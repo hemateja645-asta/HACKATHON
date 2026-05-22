@@ -1,0 +1,37 @@
+==========================================
+Total Hospitals Loaded: 10
+==========================================
+
+----------------------
+Name    : Manipal Hospital Varthur Road (formerly Columbia Asia Hospital)
+Rating  : 4
+Open    : 24x7
+Parking : Yes
+
+----------------------
+Name    : Manipal Hospitals
+Rating  : 4.5
+Open    : 24x7
+Parking : Yes
+
+----------------------
+Name    : Koshys Hospital
+Rating  : 4
+Open    : 24x7
+Parking : Yes
+
+----------------------
+Name    : Motherhood Hospital
+Rating  : 4.5
+Open    : 24x7
+Parking : Yes
+
+----------------------
+Name    : Sagar Hospitals
+Rating  : 4
+Open    : 24x7
+Parking : No
+Skipping hospital index 6 due to structural parsing error.
+Skipping hospital index 7 due to structural parsing error.
+Skipping hospital index 8 due to structural parsing error.
+Skipping hospital index 9 due to structural parsing error.

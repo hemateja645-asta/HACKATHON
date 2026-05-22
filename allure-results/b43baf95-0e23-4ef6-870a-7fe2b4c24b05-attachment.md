@@ -1,0 +1,2052 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Practo.spec.js >> finding hospitals with specific filters and data gathering
+- Location: tests\Practo.spec.js:33:5
+
+# Error details
+
+```
+Test timeout of 70000ms exceeded.
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - text:                      
+        - generic [ref=e9]:
+          - link [ref=e12] [cursor=pointer]:
+            - /url: https://www.practo.com/
+          - generic [ref=e14]:
+            - link "Find Doctors" [ref=e16] [cursor=pointer]:
+              - /url: https://www.practo.com/doctors
+              - generic [ref=e17]: Find Doctors
+            - link "Video Consult" [ref=e19] [cursor=pointer]:
+              - /url: https://www.practo.com/consult
+              - generic [ref=e20]: Video Consult
+            - link "Surgeries" [ref=e22] [cursor=pointer]:
+              - /url: https://www.practo.com/care
+              - generic [ref=e23]: Surgeries
+          - generic [ref=e24]:
+            - generic [ref=e26] [cursor=pointer]:
+              - text: NEWFor Corporates
+              - generic [ref=e27]: 
+            - generic [ref=e28] [cursor=pointer]:
+              - text: For Providers
+              - generic [ref=e29]: 
+            - generic [ref=e30] [cursor=pointer]:
+              - text: Security & help
+              - generic [ref=e31]: 
+            - link "Login / Signup" [ref=e34] [cursor=pointer]:
+              - /url: /login?redirectToPath=https%3A%2F%2Fwww.practo.com%2Fbangalore%2Fhospitals%2Fall-hospitals
+      - generic [ref=e37]:
+        - generic [ref=e40]:
+          - generic [ref=e42]:
+            - generic [ref=e44]: 
+            - textbox "Search location" [ref=e45] [cursor=pointer]: Bangalore
+          - generic [ref=e47]:
+            - generic [ref=e49]: 
+            - textbox "Search doctors, clinics, hospitals, etc." [active] [ref=e50] [cursor=pointer]: hospital
+        - generic [ref=e52]:
+          - generic [ref=e53]: Fed up of endless wait?
+          - generic [ref=e54]:
+            - text: Look for clinic with
+            - generic [ref=e55] [cursor=pointer]:
+              - text: Prime
+              - generic [ref=e56]: 
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - list [ref=e60]:
+          - heading "1,500 Hospitals in Bangalore" [level=1] [ref=e62]
+          - listitem [ref=e63]:
+            - generic [ref=e64] [cursor=pointer]:
+              - img "Estb Image" [ref=e68]
+              - generic [ref=e69]:
+                - generic [ref=e70]:
+                  - link "Manipal Hospital Varthur Road (formerly Columbia Asia Hospital)" [ref=e71]:
+                    - /url: /bangalore/hospital/columbia-asia-hospital1-whitefield?referrer=hospital_listing
+                    - heading "Manipal Hospital Varthur Road (formerly Columbia Asia Hospital)" [level=2] [ref=e72]
+                  - paragraph [ref=e73]:
+                    - generic [ref=e74]: Multi-speciality Hospital
+                    - generic [ref=e75]:
+                      - generic [ref=e76]: 
+                      - text: Whitefield and
+                      - link "+9 centers" [ref=e77]:
+                        - /url: /bangalore/hospitals-all/manipal-hospitals?specialization=hospital
+                  - paragraph [ref=e78]:
+                    - text: ₹0 - ₹1950
+                    - generic [ref=e79]: Consultation Fees
+                  - generic [ref=e80]:
+                    - generic [ref=e81]: 41 Specialities • 83 Doctors
+                    - generic [ref=e82]:
+                      - generic [ref=e83]: 
+                      - text: Open 24x7
+                - generic [ref=e85]:
+                  - generic [ref=e86]:
+                    - generic [ref=e89]:
+                      - img "Doctor Image" [ref=e93]
+                      - generic [ref=e94]:
+                        - heading "Dr. Kavya Perla" [level=3] [ref=e95]:
+                          - link "Dr. Kavya Perla" [ref=e96]:
+                            - /url: /bangalore/doctor/kavya-perla-general-physician?practice_id=1131816
+                        - paragraph [ref=e97]: General Physician
+                        - paragraph [ref=e98]: 11 years experience
+                    - generic [ref=e100]:
+                      - generic [ref=e101]:
+                        - img "Doctor Image" [ref=e105]
+                        - generic [ref=e106]:
+                          - heading "Dr. Reshu Saraogi" [level=3] [ref=e107]:
+                            - link "Dr. Reshu Saraogi" [ref=e108]:
+                              - /url: /bangalore/doctor/reshu-saraogi-gynecologist-obstetrician?practice_id=1131816
+                          - paragraph [ref=e109]: Gynecologist/Obstetrician
+                          - paragraph [ref=e110]: 21 years experience
+                      - generic [ref=e111]:
+                        - generic [ref=e113]: 
+                        - generic [ref=e114]:
+                          - text: 97%
+                          - generic [ref=e115]: • 1596 Patient Stories
+                    - generic [ref=e117]:
+                      - generic [ref=e118]:
+                        - img "Doctor Image" [ref=e122]
+                        - generic [ref=e123]:
+                          - heading "Dr. Alok Banka" [level=3] [ref=e124]:
+                            - link "Dr. Alok Banka" [ref=e125]:
+                              - /url: /bangalore/doctor/dralokbanka-ear-nose-throat-ent-specialist?practice_id=1131816
+                          - paragraph [ref=e126]: Ear-Nose-Throat (ENT) Specialist
+                          - paragraph [ref=e127]: 23 years experience
+                      - generic [ref=e128]:
+                        - generic [ref=e130]: 
+                        - generic [ref=e131]:
+                          - text: 93%
+                          - generic [ref=e132]: • 3322 Patient Stories
+                    - generic [ref=e134]:
+                      - generic [ref=e135]:
+                        - img "Doctor Image" [ref=e139]
+                        - generic [ref=e140]:
+                          - heading "Dr. Anand Arumugam" [level=3] [ref=e141]:
+                            - link "Dr. Anand Arumugam" [ref=e142]:
+                              - /url: /bangalore/doctor/dr-anand-arumugam-urologist?practice_id=1131816
+                          - paragraph [ref=e143]: Urologist
+                          - paragraph [ref=e144]: 22 years experience
+                      - generic [ref=e145]:
+                        - generic [ref=e147]: 
+                        - generic [ref=e148]:
+                          - text: 94%
+                          - generic [ref=e149]: • 862 Patient Stories
+                    - generic [ref=e151]:
+                      - generic [ref=e152]:
+                        - img "Doctor Image" [ref=e156]
+                        - generic [ref=e157]:
+                          - heading "Dr. Praveen C R" [level=3] [ref=e158]:
+                            - link "Dr. Praveen C R" [ref=e159]:
+                              - /url: /bangalore/doctor/praveen-c-r-general-surgeon?practice_id=1131816
+                          - paragraph [ref=e160]: General Surgeon
+                          - paragraph [ref=e161]: 25 years experience
+                      - generic [ref=e162]:
+                        - generic [ref=e164]: 
+                        - generic [ref=e165]:
+                          - text: 100%
+                          - generic [ref=e166]: • 157 Patient Stories
+                    - generic [ref=e168]:
+                      - generic [ref=e172]:
+                        - heading "Dr. Yogishwar A V" [level=3] [ref=e173]:
+                          - link "Dr. Yogishwar A V" [ref=e174]:
+                            - /url: /bangalore/doctor/yogishwar-av-orthopedist?practice_id=1131816
+                        - paragraph [ref=e175]: Orthopedist
+                        - paragraph [ref=e176]: 23 years experience
+                      - generic [ref=e177]:
+                        - generic [ref=e179]: 
+                        - generic [ref=e180]:
+                          - text: 94%
+                          - generic [ref=e181]: • 46 Patient Stories
+                    - generic [ref=e183]:
+                      - generic [ref=e187]:
+                        - heading "Dr. P S Murthy" [level=3] [ref=e188]:
+                          - link "Dr. P S Murthy" [ref=e189]:
+                            - /url: /bangalore/doctor/dr-p-s-murthy-1-dermatologist?practice_id=1131816
+                        - paragraph [ref=e190]: Dermatologist
+                        - paragraph [ref=e191]: 44 years experience
+                      - generic [ref=e192]:
+                        - generic [ref=e194]: 
+                        - generic [ref=e195]:
+                          - text: 94%
+                          - generic [ref=e196]: • 68 Patient Stories
+                    - generic [ref=e198]:
+                      - generic [ref=e202]:
+                        - heading "Dr. Balaji B S" [level=3] [ref=e203]:
+                          - link "Dr. Balaji B S" [ref=e204]:
+                            - /url: /bangalore/doctor/balaji-b-s-neurologist-1?practice_id=1131816
+                        - paragraph [ref=e205]: Neurologist
+                        - paragraph [ref=e206]: 18 years experience
+                      - generic [ref=e207]:
+                        - generic [ref=e209]: 
+                        - generic [ref=e210]:
+                          - text: 78%
+                          - generic [ref=e211]: • 23 Patient Stories
+                    - generic [ref=e213]:
+                      - generic [ref=e217]:
+                        - heading "Dr. Tanuja Mishra" [level=3] [ref=e218]:
+                          - link "Dr. Tanuja Mishra" [ref=e219]:
+                            - /url: /bangalore/doctor/dr-tanuja-mishra-pediatrician-1?practice_id=1131816
+                        - paragraph [ref=e220]: Pediatrician
+                        - paragraph [ref=e221]: 29 years experience
+                      - generic [ref=e222]:
+                        - generic [ref=e224]: 
+                        - generic [ref=e225]:
+                          - text: 94%
+                          - generic [ref=e226]: • 131 Patient Stories
+                    - generic [ref=e228]:
+                      - generic [ref=e232]:
+                        - heading "Dr. Priya Vernekar" [level=3] [ref=e233]:
+                          - link "Dr. Priya Vernekar" [ref=e234]:
+                            - /url: /bangalore/doctor/dr-priya-vernekar-dermatologist?practice_id=1131816
+                        - paragraph [ref=e235]: Dermatologist
+                        - paragraph [ref=e236]: 16 years experience
+                      - generic [ref=e237]:
+                        - generic [ref=e239]: 
+                        - generic [ref=e240]:
+                          - text: 93%
+                          - generic [ref=e241]: • 42 Patient Stories
+                    - paragraph [ref=e243]: See all 83 doctors
+                  - img [ref=e246]
+              - generic [ref=e247]:
+                - generic [ref=e248]:
+                  - img "Star Icon" [ref=e249]
+                  - generic [ref=e250]:
+                    - text: "4.0"
+                    - generic [ref=e251]: (2296 rated)
+                - generic [ref=e252]:
+                  - button "Book Hospital Visit" [ref=e253]
+                  - button " Call Hospital" [ref=e255]:
+                    - generic [ref=e256]: 
+                    - text: Call Hospital
+          - listitem [ref=e257]:
+            - generic [ref=e258] [cursor=pointer]:
+              - img "Estb Image" [ref=e262]
+              - generic [ref=e263]:
+                - generic [ref=e264]:
+                  - link "Manipal Hospitals" [ref=e265]:
+                    - /url: /bangalore/hospital/manipal-hospital-yeshwanthpur?referrer=hospital_listing
+                    - heading "Manipal Hospitals" [level=2] [ref=e266]
+                  - paragraph [ref=e267]:
+                    - generic [ref=e268]: Multi-speciality Hospital
+                    - generic [ref=e269]:
+                      - generic [ref=e270]: 
+                      - text: Yeshwanthpur and
+                      - link "+9 centers" [ref=e271]:
+                        - /url: /bangalore/hospitals-all/manipal-hospitals?specialization=hospital
+                  - paragraph [ref=e272]:
+                    - text: ₹850 - ₹2000
+                    - generic [ref=e273]: Consultation Fees
+                  - generic [ref=e274]:
+                    - generic [ref=e275]: 29 Specialities • 50 Doctors
+                    - generic [ref=e276]:
+                      - generic [ref=e277]: 
+                      - text: Open 24x7
+                - generic [ref=e280]:
+                  - generic [ref=e282]:
+                    - generic [ref=e283]:
+                      - img "Doctor Image" [ref=e287]
+                      - generic [ref=e288]:
+                        - heading "Dr. Abdul Majid" [level=3] [ref=e289]:
+                          - link "Dr. Abdul Majid" [ref=e290]:
+                            - /url: /bangalore/doctor/dr-abdul-majid-dermatologist-cosmetologist?practice_id=1131812
+                        - paragraph [ref=e291]: General Physician
+                        - paragraph [ref=e292]: 49 years experience
+                    - generic [ref=e293]:
+                      - generic [ref=e295]: 
+                      - generic [ref=e296]:
+                        - text: 95%
+                        - generic [ref=e297]: • 21 Patient Stories
+                  - generic [ref=e299]:
+                    - generic [ref=e300]:
+                      - img "Doctor Image" [ref=e304]
+                      - generic [ref=e305]:
+                        - heading "Dr. Divyatha Shekar" [level=3] [ref=e306]:
+                          - link "Dr. Divyatha Shekar" [ref=e307]:
+                            - /url: /bangalore/doctor/dr-divyatha-arun-general-physician?practice_id=1131812
+                        - paragraph [ref=e308]: General Physician
+                        - paragraph [ref=e309]: 19 years experience
+                    - generic [ref=e310]:
+                      - generic [ref=e312]: 
+                      - generic [ref=e313]:
+                        - text: 100%
+                        - generic [ref=e314]: • 5 Patient Stories
+                  - generic [ref=e316]:
+                    - generic [ref=e317]:
+                      - img "Doctor Image" [ref=e321]
+                      - generic [ref=e322]:
+                        - heading "Dr. Ravi Kumar V N" [level=3] [ref=e323]:
+                          - link "Dr. Ravi Kumar V N" [ref=e324]:
+                            - /url: /bangalore/doctor/dr-ravi-kumar-v-n-general-physician?practice_id=1131812
+                        - paragraph [ref=e325]: General Physician
+                        - paragraph [ref=e326]: 28 years experience
+                    - generic [ref=e327]:
+                      - generic [ref=e329]: 
+                      - generic [ref=e330]:
+                        - text: 100%
+                        - generic [ref=e331]: • 5 Patient Stories
+                  - generic [ref=e334]:
+                    - img "Doctor Image" [ref=e338]
+                    - generic [ref=e339]:
+                      - heading "Dr. Sujatha S Ganagi" [level=3] [ref=e340]:
+                        - link "Dr. Sujatha S Ganagi" [ref=e341]:
+                          - /url: /bangalore/doctor/dr-sujatha-s-ganagi-gynecologist-obstetrician?practice_id=1131812
+                      - paragraph [ref=e342]: General Physician
+                      - paragraph [ref=e343]: 26 years experience
+                  - generic [ref=e345]:
+                    - generic [ref=e346]:
+                      - img "Doctor Image" [ref=e350]
+                      - generic [ref=e351]:
+                        - heading "Dr. Kiran Chowka" [level=3] [ref=e352]:
+                          - link "Dr. Kiran Chowka" [ref=e353]:
+                            - /url: /bangalore/doctor/kiran-chouka-orthopedist?practice_id=1131812
+                        - paragraph [ref=e354]: Orthopedist
+                        - paragraph [ref=e355]: 20 years experience
+                    - generic [ref=e356]:
+                      - generic [ref=e358]: 
+                      - generic [ref=e359]:
+                        - text: 93%
+                        - generic [ref=e360]: • 209 Patient Stories
+                  - generic [ref=e362]:
+                    - generic [ref=e366]:
+                      - heading "Dr. Vidyasagar Ramappa" [level=3] [ref=e367]:
+                        - link "Dr. Vidyasagar Ramappa" [ref=e368]:
+                          - /url: /bangalore/doctor/dr-vidyasagar-ramappa-gastroenterologist?practice_id=1131812
+                      - paragraph [ref=e369]: Gastroenterologist
+                      - paragraph [ref=e370]: 21 years experience
+                    - generic [ref=e371]:
+                      - generic [ref=e373]: 
+                      - generic [ref=e374]:
+                        - text: 96%
+                        - generic [ref=e375]: • 46 Patient Stories
+                  - generic [ref=e377]:
+                    - generic [ref=e381]:
+                      - heading "Dr. Neelesh Reddy P R" [level=3] [ref=e382]:
+                        - link "Dr. Neelesh Reddy P R" [ref=e383]:
+                          - /url: /bangalore/doctor/dr-neelesh-reddy-p-r-oncologist?practice_id=1131812
+                      - paragraph [ref=e384]: Oncologist
+                      - paragraph [ref=e385]: 27 years experience
+                    - generic [ref=e386]:
+                      - generic [ref=e388]: 
+                      - generic [ref=e389]:
+                        - text: 88%
+                        - generic [ref=e390]: • 16 Patient Stories
+                  - generic [ref=e392]:
+                    - generic [ref=e396]:
+                      - heading "Dr. Sai Prasad T R" [level=3] [ref=e397]:
+                        - link "Dr. Sai Prasad T R" [ref=e398]:
+                          - /url: /bangalore/doctor/dr-sai-prasad-t-r-pediatrician?practice_id=1131812
+                      - paragraph [ref=e399]: Pediatric Surgeon
+                      - paragraph [ref=e400]: 32 years experience
+                    - generic [ref=e401]:
+                      - generic [ref=e403]: 
+                      - generic [ref=e404]:
+                        - text: 100%
+                        - generic [ref=e405]: • 27 Patient Stories
+                  - generic [ref=e407]:
+                    - generic [ref=e411]:
+                      - heading "Dr. Harisha P N" [level=3] [ref=e412]:
+                        - link "Dr. Harisha P N" [ref=e413]:
+                          - /url: /bangalore/doctor/dr-harisha-p-n-neurosurgeon?practice_id=1131812
+                      - paragraph [ref=e414]: Neurosurgeon
+                      - paragraph [ref=e415]: 22 years experience
+                    - generic [ref=e416]:
+                      - generic [ref=e418]: 
+                      - generic [ref=e419]:
+                        - text: 93%
+                        - generic [ref=e420]: • 15 Patient Stories
+                  - generic [ref=e422]:
+                    - generic [ref=e426]:
+                      - heading "Dr. Jyothi Shenoy V" [level=3] [ref=e427]:
+                        - link "Dr. Jyothi Shenoy V" [ref=e428]:
+                          - /url: /bangalore/doctor/dr-jyothi-shenoy-v-gynecologist-obstetrician?practice_id=1131812
+                      - paragraph [ref=e429]: Gynecologist/Obstetrician
+                      - paragraph [ref=e430]: 25 years experience
+                    - generic [ref=e431]:
+                      - generic [ref=e433]: 
+                      - generic [ref=e434]:
+                        - text: 92%
+                        - generic [ref=e435]: • 48 Patient Stories
+                  - paragraph [ref=e437]: See all 50 doctors
+              - generic [ref=e438]:
+                - generic [ref=e439]:
+                  - img "Star Icon" [ref=e440]
+                  - generic [ref=e441]:
+                    - text: "4.5"
+                    - generic [ref=e442]: (780 rated)
+                - generic [ref=e443]:
+                  - button "Book Hospital Visit" [ref=e444]
+                  - button " Call Hospital" [ref=e446]:
+                    - generic [ref=e447]: 
+                    - text: Call Hospital
+          - listitem [ref=e448]:
+            - generic [ref=e449] [cursor=pointer]:
+              - img "Estb Image" [ref=e453]
+              - generic [ref=e454]:
+                - generic [ref=e455]:
+                  - link "Koshys Hospital" [ref=e456]:
+                    - /url: /bangalore/hospital/koshys-hospital-ramamurthy-nagar-2-1?referrer=hospital_listing
+                    - heading "Koshys Hospital" [level=2] [ref=e457]
+                  - paragraph [ref=e458]:
+                    - generic [ref=e459]: Multi-speciality Hospital
+                    - generic [ref=e460]:
+                      - generic [ref=e461]: 
+                      - text: Ramamurthy Nagar
+                  - paragraph [ref=e462]:
+                    - text: ₹750 - ₹1250
+                    - generic [ref=e463]: Consultation Fees
+                  - generic [ref=e464]:
+                    - generic [ref=e465]: 22 Specialities • 19 Doctors
+                    - generic [ref=e466]:
+                      - generic [ref=e467]: 
+                      - text: Open 24x7
+                - generic [ref=e470]:
+                  - generic [ref=e473]:
+                    - img "Doctor Image" [ref=e477]
+                    - generic [ref=e478]:
+                      - heading "Dr. Jony Ranjan Varadi" [level=3] [ref=e479]:
+                        - link "Dr. Jony Ranjan Varadi" [ref=e480]:
+                          - /url: /bangalore/doctor/dr-jony-ranjan-varadi-general-physician?practice_id=927402
+                      - paragraph [ref=e481]: General Physician
+                      - paragraph [ref=e482]: 15 years experience
+                  - generic [ref=e484]:
+                    - generic [ref=e485]:
+                      - img "Doctor Image" [ref=e489]
+                      - generic [ref=e490]:
+                        - heading "Dr. Tessie G Thoduka" [level=3] [ref=e491]:
+                          - link "Dr. Tessie G Thoduka" [ref=e492]:
+                            - /url: /bangalore/doctor/dr-tessie-g-thoduka-gynecologist-obstetrician?practice_id=927402
+                        - paragraph [ref=e493]: General Physician
+                        - paragraph [ref=e494]: 47 years experience
+                    - generic [ref=e495]:
+                      - generic [ref=e497]: 
+                      - generic [ref=e498]:
+                        - text: 88%
+                        - generic [ref=e499]: • 111 Patient Stories
+                  - generic [ref=e501]:
+                    - generic [ref=e502]:
+                      - img "Doctor Image" [ref=e506]
+                      - generic [ref=e507]:
+                        - heading "Dr. Santhosh Kumar" [level=3] [ref=e508]:
+                          - link "Dr. Santhosh Kumar" [ref=e509]:
+                            - /url: /bangalore/doctor/dr-santhosh-kumar-9-neurologist?practice_id=927402
+                        - paragraph [ref=e510]: Neurologist
+                        - paragraph [ref=e511]: 20 years experience
+                    - generic [ref=e512]:
+                      - generic [ref=e514]: 
+                      - generic [ref=e515]:
+                        - text: 72%
+                        - generic [ref=e516]: • 65 Patient Stories
+                  - generic [ref=e518]:
+                    - generic [ref=e519]:
+                      - img "Doctor Image" [ref=e523]
+                      - generic [ref=e524]:
+                        - heading "Dr. Maruthesh Gowda" [level=3] [ref=e525]:
+                          - link "Dr. Maruthesh Gowda" [ref=e526]:
+                            - /url: /bangalore/doctor/dr-maruthesh-g-c-surgeon?practice_id=927402
+                        - paragraph [ref=e527]: Bariatric Surgeon
+                        - paragraph [ref=e528]: 22 years experience
+                    - generic [ref=e529]:
+                      - generic [ref=e531]: 
+                      - generic [ref=e532]:
+                        - text: 95%
+                        - generic [ref=e533]: • 1780 Patient Stories
+                  - generic [ref=e535]:
+                    - generic [ref=e536]:
+                      - img "Doctor Image" [ref=e540]
+                      - generic [ref=e541]:
+                        - heading "Dr. Shiva Kumar" [level=3] [ref=e542]:
+                          - link "Dr. Shiva Kumar" [ref=e543]:
+                            - /url: /bangalore/doctor/shiva-kumar-ms-orthopedist?practice_id=927402
+                        - paragraph [ref=e544]: Orthopedist
+                        - paragraph [ref=e545]: 17 years experience
+                    - generic [ref=e546]:
+                      - generic [ref=e548]: 
+                      - generic [ref=e549]:
+                        - text: 90%
+                        - generic [ref=e550]: • 11 Patient Stories
+                  - generic [ref=e552]:
+                    - generic [ref=e556]:
+                      - heading "Dr. Rani George" [level=3] [ref=e557]:
+                        - link "Dr. Rani George" [ref=e558]:
+                          - /url: /bangalore/doctor/dr-rani-george-ear-nose-throat-ent-specialist?practice_id=927402
+                      - paragraph [ref=e559]: Ear-Nose-Throat (ENT) Specialist
+                      - paragraph [ref=e560]: 29 years experience
+                    - generic [ref=e561]:
+                      - generic [ref=e563]: 
+                      - generic [ref=e564]:
+                        - text: 86%
+                        - generic [ref=e565]: • 56 Patient Stories
+                  - generic [ref=e567]:
+                    - generic [ref=e571]:
+                      - heading "Dr. Mahesh Babu" [level=3] [ref=e572]:
+                        - link "Dr. Mahesh Babu" [ref=e573]:
+                          - /url: /bangalore/doctor/dr-mahesh-babu-5-urologist?practice_id=927402
+                      - paragraph [ref=e574]: Urologist
+                      - paragraph [ref=e575]: 17 years experience
+                    - generic [ref=e576]:
+                      - generic [ref=e578]: 
+                      - generic [ref=e579]:
+                        - text: 79%
+                        - generic [ref=e580]: • 32 Patient Stories
+                  - generic [ref=e586]:
+                    - heading "Dr. Krithika J" [level=3] [ref=e587]:
+                      - link "Dr. Krithika J" [ref=e588]:
+                        - /url: /bangalore/doctor/krithika-j-plastic-surgeon?practice_id=927402
+                    - paragraph [ref=e589]: Plastic Surgeon
+                    - paragraph [ref=e590]: 15 years experience
+                  - generic [ref=e592]:
+                    - generic [ref=e596]:
+                      - heading "Dr. Aravind S Kapali" [level=3] [ref=e597]:
+                        - link "Dr. Aravind S Kapali" [ref=e598]:
+                          - /url: /bangalore/doctor/aravind-s-kapali-surgical-oncologist-oncologist?practice_id=927402
+                      - paragraph [ref=e599]: General Surgeon
+                      - paragraph [ref=e600]: 23 years experience
+                    - generic [ref=e601]:
+                      - generic [ref=e603]: 
+                      - generic [ref=e604]:
+                        - text: 100%
+                        - generic [ref=e605]: • 2 Patient Stories
+                  - generic [ref=e611]:
+                    - heading "Dr. Neehar Patil" [level=3] [ref=e612]:
+                      - link "Dr. Neehar Patil" [ref=e613]:
+                        - /url: /bangalore/doctor/dr-neehar-patil-general-physician?practice_id=927402
+                    - paragraph [ref=e614]: Pediatric Surgeon
+                    - paragraph [ref=e615]: 17 years experience
+                  - paragraph [ref=e617]: See all 19 doctors
+              - generic [ref=e618]:
+                - generic [ref=e619]:
+                  - img "Star Icon" [ref=e620]
+                  - generic [ref=e621]:
+                    - text: "4.0"
+                    - generic [ref=e622]: (1994 rated)
+                - generic [ref=e623]:
+                  - button "Book Hospital Visit" [ref=e624]
+                  - button " Call Hospital" [ref=e626]:
+                    - generic [ref=e627]: 
+                    - text: Call Hospital
+          - listitem [ref=e628]:
+            - generic [ref=e629] [cursor=pointer]:
+              - generic [ref=e632]:
+                - generic [ref=e633]:
+                  - link "Motherhood Hospital" [ref=e634]:
+                    - /url: /bangalore/hospital/motherhood-hospital-indiranagar?referrer=hospital_listing
+                    - heading "Motherhood Hospital" [level=2] [ref=e635]
+                  - paragraph [ref=e636]:
+                    - generic [ref=e637]: Multi-speciality Hospital
+                    - generic [ref=e638]:
+                      - generic [ref=e639]: 
+                      - text: Indiranagar and
+                      - link "+8 centers" [ref=e640]:
+                        - /url: /bangalore/hospitals-all/motherhood-group?specialization=hospital
+                  - paragraph [ref=e641]:
+                    - text: ₹500 - ₹1000
+                    - generic [ref=e642]: Consultation Fees
+                  - generic [ref=e643]:
+                    - generic [ref=e644]: 14 Specialities • 26 Doctors
+                    - generic [ref=e645]:
+                      - generic [ref=e646]: 
+                      - text: Open 24x7
+                - generic [ref=e649]:
+                  - generic [ref=e651]:
+                    - generic [ref=e652]:
+                      - img "Doctor Image" [ref=e656]
+                      - generic [ref=e657]:
+                        - heading "Dr. Pooja Balaji" [level=3] [ref=e658]:
+                          - link "Dr. Pooja Balaji" [ref=e659]:
+                            - /url: /bangalore/doctor/dr-pooja-general-physician?practice_id=625693
+                        - paragraph [ref=e660]: General Physician
+                        - paragraph [ref=e661]: 30 years experience
+                    - generic [ref=e662]:
+                      - generic [ref=e664]: 
+                      - generic [ref=e665]:
+                        - text: 88%
+                        - generic [ref=e666]: • 33 Patient Stories
+                  - generic [ref=e668]:
+                    - generic [ref=e669]:
+                      - img "Doctor Image" [ref=e673]
+                      - generic [ref=e674]:
+                        - heading "Dr. Priyamani" [level=3] [ref=e675]:
+                          - link "Dr. Priyamani" [ref=e676]:
+                            - /url: /bangalore/doctor/dr-priyamani-diabetologist?practice_id=625693
+                        - paragraph [ref=e677]: General Physician
+                        - paragraph [ref=e678]: 25 years experience
+                    - generic [ref=e679]:
+                      - generic [ref=e681]: 
+                      - generic [ref=e682]:
+                        - text: 100%
+                        - generic [ref=e683]: • 3 Patient Stories
+                  - generic [ref=e685]:
+                    - generic [ref=e686]:
+                      - img "Doctor Image" [ref=e690]
+                      - generic [ref=e691]:
+                        - heading "Dr. Vijay Kumar" [level=3] [ref=e692]:
+                          - link "Dr. Vijay Kumar" [ref=e693]:
+                            - /url: /bangalore/doctor/dr-vijay-kumar-9-general-physician?practice_id=625693
+                        - paragraph [ref=e694]: General Physician
+                        - paragraph [ref=e695]: 23 years experience
+                    - generic [ref=e696]:
+                      - generic [ref=e698]: 
+                      - generic [ref=e699]:
+                        - text: 91%
+                        - generic [ref=e700]: • 112 Patient Stories
+                  - generic [ref=e703]:
+                    - img "Doctor Image" [ref=e707]
+                    - generic [ref=e708]:
+                      - heading "Dr. Anitha Nathan" [level=3] [ref=e709]:
+                        - link "Dr. Anitha Nathan" [ref=e710]:
+                          - /url: /bangalore/doctor/dr-anitha-nathan-gynecologist-obstetrician?practice_id=625693
+                      - paragraph [ref=e711]: General Physician
+                      - paragraph [ref=e712]: 22 years experience
+                  - generic [ref=e714]:
+                    - generic [ref=e715]:
+                      - img "Doctor Image" [ref=e719]
+                      - generic [ref=e720]:
+                        - heading "Dr. Suvarna Jyothi G" [level=3] [ref=e721]:
+                          - link "Dr. Suvarna Jyothi G" [ref=e722]:
+                            - /url: /bangalore/doctor/suvarna-jyothi-g-gynecologist-obstetrician?practice_id=625693
+                        - paragraph [ref=e723]: Gynecologist/Obstetrician
+                        - paragraph [ref=e724]: 17 years experience
+                    - generic [ref=e725]:
+                      - generic [ref=e727]: 
+                      - generic [ref=e728]:
+                        - text: 98%
+                        - generic [ref=e729]: • 408 Patient Stories
+                  - generic [ref=e731]:
+                    - generic [ref=e735]:
+                      - heading "Dr. Deepak V Rao" [level=3] [ref=e736]:
+                        - link "Dr. Deepak V Rao" [ref=e737]:
+                          - /url: /bangalore/doctor/dr-deepak-v-rao-gynecologist-gynecologist-obstetrician?practice_id=625693
+                      - paragraph [ref=e738]: Gynecologist/Obstetrician
+                      - paragraph [ref=e739]: 39 years experience
+                    - generic [ref=e740]:
+                      - generic [ref=e742]: 
+                      - generic [ref=e743]:
+                        - text: 96%
+                        - generic [ref=e744]: • 56 Patient Stories
+                  - generic [ref=e746]:
+                    - generic [ref=e750]:
+                      - heading "Dr. Deepa Mohan Sharma" [level=3] [ref=e751]:
+                        - link "Dr. Deepa Mohan Sharma" [ref=e752]:
+                          - /url: /bangalore/doctor/dr-deepa-mohan-sharma-pediatrician?practice_id=625693
+                      - paragraph [ref=e753]: Pediatrician
+                      - paragraph [ref=e754]: 18 years experience
+                    - generic [ref=e755]:
+                      - generic [ref=e757]: 
+                      - generic [ref=e758]:
+                        - text: 97%
+                        - generic [ref=e759]: • 29 Patient Stories
+                  - generic [ref=e761]:
+                    - generic [ref=e765]:
+                      - heading "Dr. Sangeetha Rao T P" [level=3] [ref=e766]:
+                        - link "Dr. Sangeetha Rao T P" [ref=e767]:
+                          - /url: /bangalore/doctor/sangeetha-rao-t-p-gynecologist-obstetrician?practice_id=625693
+                      - paragraph [ref=e768]: Gynecologist/Obstetrician
+                      - paragraph [ref=e769]: 18 years experience
+                    - generic [ref=e770]:
+                      - generic [ref=e772]: 
+                      - generic [ref=e773]:
+                        - text: 90%
+                        - generic [ref=e774]: • 21 Patient Stories
+                  - generic [ref=e776]:
+                    - generic [ref=e780]:
+                      - heading "Dr. Vijayalakshmi M" [level=3] [ref=e781]:
+                        - link "Dr. Vijayalakshmi M" [ref=e782]:
+                          - /url: /bangalore/doctor/dr-vijayalakshmi-m-gynecologist-obstetrician?practice_id=625693
+                      - paragraph [ref=e783]: Gynecologist/Obstetrician
+                      - paragraph [ref=e784]: 47 years experience
+                    - generic [ref=e785]:
+                      - generic [ref=e787]: 
+                      - generic [ref=e788]:
+                        - text: 96%
+                        - generic [ref=e789]: • 125 Patient Stories
+                  - generic [ref=e791]:
+                    - generic [ref=e795]:
+                      - heading "Dr. Priyanka Reddy" [level=3] [ref=e796]:
+                        - link "Dr. Priyanka Reddy" [ref=e797]:
+                          - /url: /bangalore/doctor/priyanka-reddy-gynecologist-obstetrician?practice_id=625693
+                      - paragraph [ref=e798]: Infertility Specialist
+                      - paragraph [ref=e799]: 15 years experience
+                    - generic [ref=e800]:
+                      - generic [ref=e802]: 
+                      - generic [ref=e803]:
+                        - text: 99%
+                        - generic [ref=e804]: • 130 Patient Stories
+                  - paragraph [ref=e806]: See all 26 doctors
+              - generic [ref=e807]:
+                - generic [ref=e808]:
+                  - img "Star Icon" [ref=e809]
+                  - generic [ref=e810]:
+                    - text: "4.5"
+                    - generic [ref=e811]: (1761 rated)
+                - generic [ref=e812]:
+                  - button "Book Hospital Visit" [ref=e813]
+                  - button " Call Hospital" [ref=e815]:
+                    - generic [ref=e816]: 
+                    - text: Call Hospital
+          - listitem [ref=e817]:
+            - generic [ref=e818] [cursor=pointer]:
+              - generic [ref=e821]:
+                - generic [ref=e822]:
+                  - link "Motherhood Hospital" [ref=e823]:
+                    - /url: /bangalore/hospital/motherhood-hospital-whitefield-3?referrer=hospital_listing
+                    - heading "Motherhood Hospital" [level=2] [ref=e824]
+                  - paragraph [ref=e825]:
+                    - generic [ref=e826]: Multi-speciality Hospital
+                    - generic [ref=e827]:
+                      - generic [ref=e828]: 
+                      - text: Whitefield and
+                      - link "+2 centers" [ref=e829]:
+                        - /url: /bangalore/hospitals-all/motherhood-hospitals-bangalore?specialization=hospital
+                  - paragraph [ref=e830]:
+                    - text: ₹800 - ₹1000
+                    - generic [ref=e831]: Consultation Fees
+                  - generic [ref=e832]:
+                    - generic [ref=e833]: 6 Specialities • 9 Doctors
+                    - generic [ref=e834]:
+                      - generic [ref=e835]: 
+                      - text: Open 24x7
+                - generic [ref=e838]:
+                  - generic [ref=e840]:
+                    - generic [ref=e841]:
+                      - img "Doctor Image" [ref=e845]
+                      - generic [ref=e846]:
+                        - heading "Dr. Anitha B.R" [level=3] [ref=e847]:
+                          - link "Dr. Anitha B.R" [ref=e848]:
+                            - /url: /bangalore/doctor/dr-anitha-b-r-gynecologist-obstetrician?practice_id=1106420
+                        - paragraph [ref=e849]: Gynecologist/Obstetrician
+                        - paragraph [ref=e850]: 28 years experience
+                    - generic [ref=e851]:
+                      - generic [ref=e853]: 
+                      - generic [ref=e854]:
+                        - text: 91%
+                        - generic [ref=e855]: • 203 Patient Stories
+                  - generic [ref=e857]:
+                    - generic [ref=e858]:
+                      - img "Doctor Image" [ref=e862]
+                      - generic [ref=e863]:
+                        - heading "Dr. Chetak.A.N" [level=3] [ref=e864]:
+                          - link "Dr. Chetak.A.N" [ref=e865]:
+                            - /url: /bangalore/doctor/dr-chetak-a-n-1-pediatrician?practice_id=1106420
+                        - paragraph [ref=e866]: Pediatrician
+                        - paragraph [ref=e867]: 20 years experience
+                    - generic [ref=e868]:
+                      - generic [ref=e870]: 
+                      - generic [ref=e871]:
+                        - text: 91%
+                        - generic [ref=e872]: • 186 Patient Stories
+                  - generic [ref=e874]:
+                    - generic [ref=e875]:
+                      - img "Doctor Image" [ref=e879]
+                      - generic [ref=e880]:
+                        - heading "Dr. Smitha D S" [level=3] [ref=e881]:
+                          - link "Dr. Smitha D S" [ref=e882]:
+                            - /url: /bangalore/doctor/dr-smitha-d-s-gynecologist-obstetrician?practice_id=1106420
+                        - paragraph [ref=e883]: Gynecologist/Obstetrician
+                        - paragraph [ref=e884]: 17 years experience
+                    - generic [ref=e885]:
+                      - generic [ref=e887]: 
+                      - generic [ref=e888]: 100%
+                  - generic [ref=e890]:
+                    - generic [ref=e891]:
+                      - img "Doctor Image" [ref=e895]
+                      - generic [ref=e896]:
+                        - heading "Dr. Swati Shree" [level=3] [ref=e897]:
+                          - link "Dr. Swati Shree" [ref=e898]:
+                            - /url: /bangalore/doctor/swati-shree-gynecologist-obstetrician-2?practice_id=1106420
+                        - paragraph [ref=e899]: Infertility Specialist
+                        - paragraph [ref=e900]: 12 years experience
+                    - generic [ref=e901]:
+                      - generic [ref=e903]: 
+                      - generic [ref=e904]:
+                        - text: 93%
+                        - generic [ref=e905]: • 15 Patient Stories
+                  - generic [ref=e907]:
+                    - generic [ref=e908]:
+                      - img "Doctor Image" [ref=e912]
+                      - generic [ref=e913]:
+                        - heading "Dr. Malini R S" [level=3] [ref=e914]:
+                          - link "Dr. Malini R S" [ref=e915]:
+                            - /url: /bangalore/doctor/dr-malini-r-s-gynecologist-obstetrician?practice_id=1106420
+                        - paragraph [ref=e916]: Gynecologist/Obstetrician
+                        - paragraph [ref=e917]: 21 years experience
+                    - generic [ref=e918]:
+                      - generic [ref=e920]: 
+                      - generic [ref=e921]:
+                        - text: 95%
+                        - generic [ref=e922]: • 35 Patient Stories
+                  - generic [ref=e924]:
+                    - generic [ref=e928]:
+                      - heading "Dr. Nirmala M" [level=3] [ref=e929]:
+                        - link "Dr. Nirmala M" [ref=e930]:
+                          - /url: /bangalore/doctor/nirmala-m-gynecologist-obstetrician?practice_id=1106420
+                      - paragraph [ref=e931]: Gynecologist/Obstetrician
+                      - paragraph [ref=e932]: 27 years experience
+                    - generic [ref=e933]:
+                      - generic [ref=e935]: 
+                      - generic [ref=e936]:
+                        - text: 97%
+                        - generic [ref=e937]: • 51 Patient Stories
+                  - generic [ref=e939]:
+                    - generic [ref=e943]:
+                      - heading "Dr. Madhusudhan Naidu" [level=3] [ref=e944]:
+                        - link "Dr. Madhusudhan Naidu" [ref=e945]:
+                          - /url: /bangalore/doctor/dr-madhusudhan-naidu-gynecologist-obstetrician?practice_id=1106420
+                      - paragraph [ref=e946]: Gynecologist/Obstetrician
+                      - paragraph [ref=e947]: 24 years experience
+                    - generic [ref=e948]:
+                      - generic [ref=e950]: 
+                      - generic [ref=e951]:
+                        - text: 95%
+                        - generic [ref=e952]: • 60 Patient Stories
+                  - generic [ref=e958]:
+                    - heading "Dr. Ragunath.N" [level=3] [ref=e959]:
+                      - link "Dr. Ragunath.N" [ref=e960]:
+                        - /url: /bangalore/doctor/dr-ragunath-n-anesthesiologist?practice_id=1106420
+                    - paragraph [ref=e961]: Anesthesiologist
+                    - paragraph [ref=e962]: 23 years experience
+                  - generic [ref=e968]:
+                    - heading "Dr. Channakeshava. N" [level=3] [ref=e969]:
+                      - link "Dr. Channakeshava. N" [ref=e970]:
+                        - /url: /bangalore/doctor/mr-dr-channakeshava-n-anesthesiologist?practice_id=1106420
+                    - paragraph [ref=e971]: Anesthesiologist
+                    - paragraph [ref=e972]: 14 years experience
+              - generic [ref=e973]:
+                - generic [ref=e974]:
+                  - img "Star Icon" [ref=e975]
+                  - generic [ref=e976]:
+                    - text: "4.5"
+                    - generic [ref=e977]: (1007 rated)
+                - generic [ref=e978]:
+                  - button "Book Hospital Visit" [ref=e979]
+                  - button " Call Hospital" [ref=e981]:
+                    - generic [ref=e982]: 
+                    - text: Call Hospital
+          - listitem [ref=e983]:
+            - generic [ref=e984] [cursor=pointer]:
+              - generic [ref=e987]:
+                - generic [ref=e988]:
+                  - link "Sagar Hospitals" [ref=e989]:
+                    - /url: /bangalore/hospital/sagar-hospitals-banashankari?referrer=hospital_listing
+                    - heading "Sagar Hospitals" [level=2] [ref=e990]
+                  - paragraph [ref=e991]:
+                    - generic [ref=e992]: Multi-speciality Hospital
+                    - generic [ref=e993]:
+                      - generic [ref=e994]: 
+                      - text: Banashankari
+                  - paragraph [ref=e995]:
+                    - text: ₹700 - ₹1500
+                    - generic [ref=e996]: Consultation Fees
+                  - generic [ref=e997]:
+                    - generic [ref=e998]: 23 Specialities • 23 Doctors
+                    - generic [ref=e999]:
+                      - generic [ref=e1000]: 
+                      - text: Open 24x7
+                - generic [ref=e1003]:
+                  - generic [ref=e1005]:
+                    - generic [ref=e1006]:
+                      - img "Doctor Image" [ref=e1010]
+                      - generic [ref=e1011]:
+                        - heading "Dr. Kamal Bhalla" [level=3] [ref=e1012]:
+                          - link "Dr. Kamal Bhalla" [ref=e1013]:
+                            - /url: /bangalore/doctor/dr-kamal-ballal-internal-medicine?practice_id=930035
+                        - paragraph [ref=e1014]: Internal Medicine
+                        - paragraph [ref=e1015]: 29 years experience
+                    - generic [ref=e1016]:
+                      - generic [ref=e1018]: 
+                      - generic [ref=e1019]:
+                        - text: 86%
+                        - generic [ref=e1020]: • 35 Patient Stories
+                  - generic [ref=e1022]:
+                    - generic [ref=e1023]:
+                      - img "Doctor Image" [ref=e1027]
+                      - generic [ref=e1028]:
+                        - heading "Dr. Nikhil B" [level=3] [ref=e1029]:
+                          - link "Dr. Nikhil B" [ref=e1030]:
+                            - /url: /bangalore/doctor/nikhil-b?practice_id=930035
+                        - paragraph [ref=e1031]: General Practitioner
+                        - paragraph [ref=e1032]: 17 years experience
+                    - generic [ref=e1033]:
+                      - generic [ref=e1035]: 
+                      - generic [ref=e1036]:
+                        - text: 85%
+                        - generic [ref=e1037]: • 13 Patient Stories
+                  - generic [ref=e1039]:
+                    - generic [ref=e1040]:
+                      - img "Doctor Image" [ref=e1044]
+                      - generic [ref=e1045]:
+                        - heading "Dr. Channaraya V" [level=3] [ref=e1046]:
+                          - link "Dr. Channaraya V" [ref=e1047]:
+                            - /url: /bangalore/doctor/dr-prof-channaraya-v-general-physician?practice_id=930035
+                        - paragraph [ref=e1048]: General Physician
+                        - paragraph [ref=e1049]: 44 years experience
+                    - generic [ref=e1050]:
+                      - generic [ref=e1052]: 
+                      - generic [ref=e1053]:
+                        - text: 92%
+                        - generic [ref=e1054]: • 12 Patient Stories
+                  - generic [ref=e1056]:
+                    - generic [ref=e1057]:
+                      - img "Doctor Image" [ref=e1061]
+                      - generic [ref=e1062]:
+                        - heading "Dr. Vishwanath V Bellad" [level=3] [ref=e1063]:
+                          - link "Dr. Vishwanath V Bellad" [ref=e1064]:
+                            - /url: /bangalore/doctor/vishwanath-v-bellad-pulmonologist?practice_id=930035
+                        - paragraph [ref=e1065]: Pulmonologist
+                        - paragraph [ref=e1066]: 32 years experience
+                    - generic [ref=e1067]:
+                      - generic [ref=e1069]: 
+                      - generic [ref=e1070]:
+                        - text: 97%
+                        - generic [ref=e1071]: • 112 Patient Stories
+                  - generic [ref=e1073]:
+                    - generic [ref=e1074]:
+                      - img "Doctor Image" [ref=e1078]
+                      - generic [ref=e1079]:
+                        - heading "Dr. Poornachandra KS" [level=3] [ref=e1080]:
+                          - link "Dr. Poornachandra KS" [ref=e1081]:
+                            - /url: /bangalore/doctor/dr-k-s-poornachandra-gastroenterologist?practice_id=930035
+                        - paragraph [ref=e1082]: Gastroenterologist
+                        - paragraph [ref=e1083]: 26 years experience
+                    - generic [ref=e1084]:
+                      - generic [ref=e1086]: 
+                      - generic [ref=e1087]:
+                        - text: 95%
+                        - generic [ref=e1088]: • 1243 Patient Stories
+                  - generic [ref=e1090]:
+                    - generic [ref=e1094]:
+                      - heading "Dr. Shanthala S" [level=3] [ref=e1095]:
+                        - link "Dr. Shanthala S" [ref=e1096]:
+                          - /url: /bangalore/doctor/dr-shanthala-s-gynecologist-obstetrician?practice_id=930035
+                      - paragraph [ref=e1097]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1098]: 31 years experience
+                    - generic [ref=e1099]:
+                      - generic [ref=e1101]: 
+                      - generic [ref=e1102]:
+                        - text: 82%
+                        - generic [ref=e1103]: • 99 Patient Stories
+                  - generic [ref=e1105]:
+                    - generic [ref=e1109]:
+                      - heading "Dr. Arun L Naik" [level=3] [ref=e1110]:
+                        - link "Dr. Arun L Naik" [ref=e1111]:
+                          - /url: /bangalore/doctor/dr-arun-l-naik-neurosurgeon-1?practice_id=930035
+                      - paragraph [ref=e1112]: Neurosurgeon
+                      - paragraph [ref=e1113]: 26 years experience
+                    - generic [ref=e1114]:
+                      - generic [ref=e1116]: 
+                      - generic [ref=e1117]:
+                        - text: 91%
+                        - generic [ref=e1118]: • 374 Patient Stories
+                  - generic [ref=e1120]:
+                    - generic [ref=e1124]:
+                      - heading "Dr. Savinay K S" [level=3] [ref=e1125]:
+                        - link "Dr. Savinay K S" [ref=e1126]:
+                          - /url: /bangalore/doctor/savinay-kanchibail-suresh-paediatrics?practice_id=930035
+                      - paragraph [ref=e1127]: Pediatrician
+                      - paragraph [ref=e1128]: 23 years experience
+                    - generic [ref=e1129]:
+                      - generic [ref=e1131]: 
+                      - generic [ref=e1132]:
+                        - text: 100%
+                        - generic [ref=e1133]: • 4 Patient Stories
+                  - generic [ref=e1135]:
+                    - generic [ref=e1139]:
+                      - heading "Dr. Manjunath R" [level=3] [ref=e1140]:
+                        - link "Dr. Manjunath R" [ref=e1141]:
+                          - /url: /bangalore/doctor/dr-manjunath-r-1-internal-medicine?practice_id=930035
+                      - paragraph [ref=e1142]: Internal Medicine
+                      - paragraph [ref=e1143]: 41 years experience
+                    - generic [ref=e1144]:
+                      - generic [ref=e1146]: 
+                      - generic [ref=e1147]: 100%
+                  - generic [ref=e1149]:
+                    - generic [ref=e1153]:
+                      - heading "Dr. S Prasanna" [level=3] [ref=e1154]:
+                        - link "Dr. S Prasanna" [ref=e1155]:
+                          - /url: /bangalore/doctor/dr-s-prasanna-1-ear-nose-throat-ent-specialist?practice_id=930035
+                      - paragraph [ref=e1156]: Neurologist
+                      - paragraph [ref=e1157]: 15 years experience
+                    - generic [ref=e1158]:
+                      - generic [ref=e1160]: 
+                      - generic [ref=e1161]:
+                        - text: 100%
+                        - generic [ref=e1162]: • 4 Patient Stories
+                  - paragraph [ref=e1164]: See all 23 doctors
+              - generic [ref=e1165]:
+                - generic [ref=e1166]:
+                  - img "Star Icon" [ref=e1167]
+                  - generic [ref=e1168]:
+                    - text: "4.0"
+                    - generic [ref=e1169]: (482 rated)
+                - generic [ref=e1170]:
+                  - button "Book Hospital Visit" [ref=e1171]
+                  - button " Call Hospital" [ref=e1173]:
+                    - generic [ref=e1174]: 
+                    - text: Call Hospital
+          - listitem [ref=e1175]:
+            - generic [ref=e1176] [cursor=pointer]:
+              - generic [ref=e1179]:
+                - generic [ref=e1180]:
+                  - link "Apollo Cradle & Children’s Hospital" [ref=e1181]:
+                    - /url: /bangalore/hospital/apollo-cradle-4-marathahalli?referrer=hospital_listing
+                    - heading "Apollo Cradle & Children’s Hospital" [level=2] [ref=e1182]
+                  - paragraph [ref=e1183]:
+                    - generic [ref=e1184]: Multi-speciality Hospital
+                    - generic [ref=e1185]:
+                      - generic [ref=e1186]: 
+                      - text: Whitefield and
+                      - link "+2 centers" [ref=e1187]:
+                        - /url: /bangalore/hospitals-all/apollo-cradle-bangalore?specialization=hospital
+                  - paragraph [ref=e1188]:
+                    - text: ₹500 - ₹1050
+                    - generic [ref=e1189]: Consultation Fees
+                  - generic [ref=e1190]:
+                    - generic [ref=e1191]: 6 Specialities • 13 Doctors
+                    - generic [ref=e1192]:
+                      - generic [ref=e1193]: 
+                      - text: Open 24x7
+                - generic [ref=e1196]:
+                  - generic [ref=e1198]:
+                    - generic [ref=e1199]:
+                      - img "Doctor Image" [ref=e1203]
+                      - generic [ref=e1204]:
+                        - heading "Dr. Garima Jain" [level=3] [ref=e1205]:
+                          - link "Dr. Garima Jain" [ref=e1206]:
+                            - /url: /bangalore/doctor/dr-garima-jain-gynecologist-obstetrician?practice_id=1147974
+                        - paragraph [ref=e1207]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1208]: 29 years experience
+                    - generic [ref=e1209]:
+                      - generic [ref=e1211]: 
+                      - generic [ref=e1212]:
+                        - text: 94%
+                        - generic [ref=e1213]: • 205 Patient Stories
+                  - generic [ref=e1215]:
+                    - generic [ref=e1216]:
+                      - img "Doctor Image" [ref=e1220]
+                      - generic [ref=e1221]:
+                        - heading "Dr. Kavitha V Reddy" [level=3] [ref=e1222]:
+                          - link "Dr. Kavitha V Reddy" [ref=e1223]:
+                            - /url: /bangalore/doctor/dr-kavitha-v-reddy-gynecologist-obstetrician-1?practice_id=1147974
+                        - paragraph [ref=e1224]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1225]: 25 years experience
+                    - generic [ref=e1226]:
+                      - generic [ref=e1228]: 
+                      - generic [ref=e1229]:
+                        - text: 83%
+                        - generic [ref=e1230]: • 146 Patient Stories
+                  - generic [ref=e1232]:
+                    - generic [ref=e1233]:
+                      - img "Doctor Image" [ref=e1237]
+                      - generic [ref=e1238]:
+                        - heading "Dr. Kanti sahu" [level=3] [ref=e1239]:
+                          - link "Dr. Kanti sahu" [ref=e1240]:
+                            - /url: /bangalore/doctor/dr-kanti-sahu-3-gynecologist-obstetrician?practice_id=1147974
+                        - paragraph [ref=e1241]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1242]: 31 years experience
+                    - generic [ref=e1243]:
+                      - generic [ref=e1245]: 
+                      - generic [ref=e1246]:
+                        - text: 82%
+                        - generic [ref=e1247]: • 65 Patient Stories
+                  - generic [ref=e1249]:
+                    - generic [ref=e1250]:
+                      - img "Doctor Image" [ref=e1254]
+                      - generic [ref=e1255]:
+                        - heading "Dr. Sunil Kumar G" [level=3] [ref=e1256]:
+                          - link "Dr. Sunil Kumar G" [ref=e1257]:
+                            - /url: /bangalore/doctor/dr-sunil-kumar-g-pediatrician?practice_id=1147974
+                        - paragraph [ref=e1258]: Pediatrician
+                        - paragraph [ref=e1259]: 14 years experience
+                    - generic [ref=e1260]:
+                      - generic [ref=e1262]: 
+                      - generic [ref=e1263]:
+                        - text: 95%
+                        - generic [ref=e1264]: • 41 Patient Stories
+                  - generic [ref=e1266]:
+                    - generic [ref=e1267]:
+                      - img "Doctor Image" [ref=e1271]
+                      - generic [ref=e1272]:
+                        - heading "Dr. Debarati Das" [level=3] [ref=e1273]:
+                          - link "Dr. Debarati Das" [ref=e1274]:
+                            - /url: /bangalore/doctor/debarati-das-pediatrician?practice_id=1147974
+                        - paragraph [ref=e1275]: Pediatrician
+                        - paragraph [ref=e1276]: 10 years experience
+                    - generic [ref=e1277]:
+                      - generic [ref=e1279]: 
+                      - generic [ref=e1280]:
+                        - text: 100%
+                        - generic [ref=e1281]: • 11 Patient Stories
+                  - generic [ref=e1283]:
+                    - generic [ref=e1287]:
+                      - heading "Dr. Jakka Sai Manasa Reddy" [level=3] [ref=e1288]:
+                        - link "Dr. Jakka Sai Manasa Reddy" [ref=e1289]:
+                          - /url: /bangalore/doctor/jakka-sai-manasa-reddy-gynecologist-obstetrician?practice_id=1147974
+                      - paragraph [ref=e1290]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1291]: 12 years experience
+                    - generic [ref=e1292]:
+                      - generic [ref=e1294]: 
+                      - generic [ref=e1295]:
+                        - text: 93%
+                        - generic [ref=e1296]: • 73 Patient Stories
+                  - generic [ref=e1298]:
+                    - generic [ref=e1302]:
+                      - heading "Dr. Ramya Krishna M V" [level=3] [ref=e1303]:
+                        - link "Dr. Ramya Krishna M V" [ref=e1304]:
+                          - /url: /bangalore/doctor/ramya-krishna-m-v-gynecologist-obstetrician?practice_id=1147974
+                      - paragraph [ref=e1305]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1306]: 12 years experience
+                    - generic [ref=e1307]:
+                      - generic [ref=e1309]: 
+                      - generic [ref=e1310]:
+                        - text: 96%
+                        - generic [ref=e1311]: • 49 Patient Stories
+                  - generic [ref=e1313]:
+                    - generic [ref=e1317]:
+                      - heading "Dr. Shounak Choudhury" [level=3] [ref=e1318]:
+                        - link "Dr. Shounak Choudhury" [ref=e1319]:
+                          - /url: /bangalore/doctor/dr-shounak-choudhury-pediatric-surgeon?practice_id=1147974
+                      - paragraph [ref=e1320]: Pediatric Surgeon
+                      - paragraph [ref=e1321]: 17 years experience
+                    - generic [ref=e1322]:
+                      - generic [ref=e1324]: 
+                      - generic [ref=e1325]:
+                        - text: 89%
+                        - generic [ref=e1326]: • 35 Patient Stories
+                  - generic [ref=e1328]:
+                    - generic [ref=e1332]:
+                      - heading "Dr. Prachi Bhosale" [level=3] [ref=e1333]:
+                        - link "Dr. Prachi Bhosale" [ref=e1334]:
+                          - /url: /bangalore/doctor/dr-prachi-bhosale-pediatrician?practice_id=1147974
+                      - paragraph [ref=e1335]: Pediatrician
+                      - paragraph [ref=e1336]: 21 years experience
+                    - generic [ref=e1337]:
+                      - generic [ref=e1339]: 
+                      - generic [ref=e1340]:
+                        - text: 92%
+                        - generic [ref=e1341]: • 132 Patient Stories
+                  - generic [ref=e1343]:
+                    - generic [ref=e1347]:
+                      - heading "Ms. Anwesa Hajra" [level=3] [ref=e1348]:
+                        - link "Ms. Anwesa Hajra" [ref=e1349]:
+                          - /url: /bangalore/doctor/dr-anwesa-hajra-dietitian-nutritionist?practice_id=1147974
+                      - paragraph [ref=e1350]: Dietitian/Nutritionist
+                      - paragraph [ref=e1351]: 13 years experience
+                    - generic [ref=e1352]:
+                      - generic [ref=e1354]: 
+                      - generic [ref=e1355]:
+                        - text: 100%
+                        - generic [ref=e1356]: • 2 Patient Stories
+                  - paragraph [ref=e1358]: See all 13 doctors
+              - generic [ref=e1359]:
+                - generic [ref=e1360]:
+                  - img "Star Icon" [ref=e1361]
+                  - generic [ref=e1362]:
+                    - text: "4.5"
+                    - generic [ref=e1363]: (1494 rated)
+                - generic [ref=e1364]:
+                  - button "Book Hospital Visit" [ref=e1365]
+                  - button " Call Hospital" [ref=e1367]:
+                    - generic [ref=e1368]: 
+                    - text: Call Hospital
+          - listitem [ref=e1369]:
+            - generic [ref=e1370] [cursor=pointer]:
+              - generic [ref=e1373]:
+                - generic [ref=e1374]:
+                  - link "Manipal Hospital" [ref=e1375]:
+                    - /url: /bangalore/hospital/columbia-asia-hospital-hebbala-hebbal?referrer=hospital_listing
+                    - heading "Manipal Hospital" [level=2] [ref=e1376]
+                  - paragraph [ref=e1377]:
+                    - generic [ref=e1378]: Multi-speciality Hospital
+                    - generic [ref=e1379]:
+                      - generic [ref=e1380]: 
+                      - text: Hebbal and
+                      - link "+9 centers" [ref=e1381]:
+                        - /url: /bangalore/hospitals-all/manipal-hospitals?specialization=hospital
+                  - paragraph [ref=e1382]:
+                    - text: ₹0 - ₹5500
+                    - generic [ref=e1383]: Consultation Fees
+                  - generic [ref=e1384]:
+                    - generic [ref=e1385]: 42 Specialities • 94 Doctors
+                    - generic [ref=e1386]:
+                      - generic [ref=e1387]: 
+                      - text: Open 24x7
+                - generic [ref=e1390]:
+                  - generic [ref=e1392]:
+                    - generic [ref=e1393]:
+                      - img "Doctor Image" [ref=e1397]
+                      - generic [ref=e1398]:
+                        - heading "Dr. Sachin" [level=3] [ref=e1399]:
+                          - link "Dr. Sachin" [ref=e1400]:
+                            - /url: /bangalore/doctor/sachin-56-general-physician?practice_id=637575
+                        - paragraph [ref=e1401]: General Physician
+                        - paragraph [ref=e1402]: 17 years experience
+                    - generic [ref=e1403]:
+                      - generic [ref=e1405]: 
+                      - generic [ref=e1406]:
+                        - text: 97%
+                        - generic [ref=e1407]: • 76 Patient Stories
+                  - generic [ref=e1409]:
+                    - generic [ref=e1410]:
+                      - img "Doctor Image" [ref=e1414]
+                      - generic [ref=e1415]:
+                        - heading "Dr. Amarnath K A" [level=3] [ref=e1416]:
+                          - link "Dr. Amarnath K A" [ref=e1417]:
+                            - /url: /bangalore/doctor/dr-amarnath-k-a-general-physician?practice_id=637575
+                        - paragraph [ref=e1418]: General Physician
+                        - paragraph [ref=e1419]: 22 years experience
+                    - generic [ref=e1420]:
+                      - generic [ref=e1422]: 
+                      - generic [ref=e1423]:
+                        - text: 96%
+                        - generic [ref=e1424]: • 23 Patient Stories
+                  - generic [ref=e1427]:
+                    - img "Doctor Image" [ref=e1431]
+                    - generic [ref=e1432]:
+                      - heading "Dr. Pallavi D Rao" [level=3] [ref=e1433]:
+                        - link "Dr. Pallavi D Rao" [ref=e1434]:
+                          - /url: /bangalore/doctor/pallavi-d-rao?practice_id=637575
+                      - paragraph [ref=e1435]: General Physician
+                      - paragraph [ref=e1436]: 14 years experience
+                  - generic [ref=e1438]:
+                    - generic [ref=e1439]:
+                      - img "Doctor Image" [ref=e1443]
+                      - generic [ref=e1444]:
+                        - heading "Dr. Hirennappa B. Udnur" [level=3] [ref=e1445]:
+                          - link "Dr. Hirennappa B. Udnur" [ref=e1446]:
+                            - /url: /bangalore/doctor/dr-hirennappa-b-udnur-pulmonologist?practice_id=637575
+                        - paragraph [ref=e1447]: Pulmonologist
+                        - paragraph [ref=e1448]: 23 years experience
+                    - generic [ref=e1449]:
+                      - generic [ref=e1451]: 
+                      - generic [ref=e1452]:
+                        - text: 94%
+                        - generic [ref=e1453]: • 771 Patient Stories
+                  - generic [ref=e1455]:
+                    - generic [ref=e1456]:
+                      - img "Doctor Image" [ref=e1460]
+                      - generic [ref=e1461]:
+                        - heading "Dr. Archana Muralidharan" [level=3] [ref=e1462]:
+                          - link "Dr. Archana Muralidharan" [ref=e1463]:
+                            - /url: /bangalore/doctor/dr-archana-muralidharan-ear-nose-throat-ent-specialist-2?practice_id=637575
+                        - paragraph [ref=e1464]: Ear-Nose-Throat (ENT) Specialist
+                        - paragraph [ref=e1465]: 24 years experience
+                    - generic [ref=e1466]:
+                      - generic [ref=e1468]: 
+                      - generic [ref=e1469]:
+                        - text: 87%
+                        - generic [ref=e1470]: • 41 Patient Stories
+                  - generic [ref=e1472]:
+                    - generic [ref=e1476]:
+                      - heading "Dr. Sreenivasa D" [level=3] [ref=e1477]:
+                        - link "Dr. Sreenivasa D" [ref=e1478]:
+                          - /url: /bangalore/doctor/dr-sreenivasa-d-gastroenterologist?practice_id=637575
+                      - paragraph [ref=e1479]: Gastroenterologist
+                      - paragraph [ref=e1480]: 39 years experience
+                    - generic [ref=e1481]:
+                      - generic [ref=e1483]: 
+                      - generic [ref=e1484]:
+                        - text: 90%
+                        - generic [ref=e1485]: • 145 Patient Stories
+                  - generic [ref=e1487]:
+                    - generic [ref=e1491]:
+                      - heading "Dr. Kumar Kenchappa" [level=3] [ref=e1492]:
+                        - link "Dr. Kumar Kenchappa" [ref=e1493]:
+                          - /url: /bangalore/doctor/dr-kumar-kenchappa?practice_id=637575
+                      - paragraph [ref=e1494]: Cardiologist
+                      - paragraph [ref=e1495]: 23 years experience
+                    - generic [ref=e1496]:
+                      - generic [ref=e1498]: 
+                      - generic [ref=e1499]:
+                        - text: 97%
+                        - generic [ref=e1500]: • 89 Patient Stories
+                  - generic [ref=e1502]:
+                    - generic [ref=e1506]:
+                      - heading "Dr. Ajay Shetty" [level=3] [ref=e1507]:
+                        - link "Dr. Ajay Shetty" [ref=e1508]:
+                          - /url: /bangalore/doctor/dr-ajay-shetty-urologist-1?practice_id=637575
+                      - paragraph [ref=e1509]: Urologist
+                      - paragraph [ref=e1510]: 22 years experience
+                    - generic [ref=e1511]:
+                      - generic [ref=e1513]: 
+                      - generic [ref=e1514]:
+                        - text: 88%
+                        - generic [ref=e1515]: • 186 Patient Stories
+                  - generic [ref=e1517]:
+                    - generic [ref=e1521]:
+                      - heading "Dr. Raghavendra H" [level=3] [ref=e1522]:
+                        - link "Dr. Raghavendra H" [ref=e1523]:
+                          - /url: /bangalore/doctor/raghavendra-h-rheumatologist?practice_id=637575
+                      - paragraph [ref=e1524]: Rheumatologist
+                      - paragraph [ref=e1525]: 14 years experience
+                    - generic [ref=e1526]:
+                      - generic [ref=e1528]: 
+                      - generic [ref=e1529]:
+                        - text: 100%
+                        - generic [ref=e1530]: • 16 Patient Stories
+                  - generic [ref=e1532]:
+                    - generic [ref=e1536]:
+                      - heading "Dr. Jayateerth W Kulkarni" [level=3] [ref=e1537]:
+                        - link "Dr. Jayateerth W Kulkarni" [ref=e1538]:
+                          - /url: /bangalore/doctor/dr-jayateerth-w-kulkarni-orthopedist?practice_id=637575
+                      - paragraph [ref=e1539]: Orthopedist
+                      - paragraph [ref=e1540]: 39 years experience
+                    - generic [ref=e1541]:
+                      - generic [ref=e1543]: 
+                      - generic [ref=e1544]:
+                        - text: 97%
+                        - generic [ref=e1545]: • 703 Patient Stories
+                  - paragraph [ref=e1547]: See all 94 doctors
+              - generic [ref=e1548]:
+                - generic [ref=e1549]:
+                  - img "Star Icon" [ref=e1550]
+                  - generic [ref=e1551]:
+                    - text: "3.5"
+                    - generic [ref=e1552]: (694 rated)
+                - generic [ref=e1553]:
+                  - button "Book Hospital Visit" [ref=e1554]
+                  - button " Call Hospital" [ref=e1556]:
+                    - generic [ref=e1557]: 
+                    - text: Call Hospital
+          - listitem [ref=e1558]:
+            - generic [ref=e1559] [cursor=pointer]:
+              - generic [ref=e1562]:
+                - generic [ref=e1563]:
+                  - link "Manipal Hospital" [ref=e1564]:
+                    - /url: /bangalore/hospital/dr-malathi-manipal-hospital-jayanagar?referrer=hospital_listing
+                    - heading "Manipal Hospital" [level=2] [ref=e1565]
+                  - paragraph [ref=e1566]:
+                    - generic [ref=e1567]: Multi-speciality Hospital
+                    - generic [ref=e1568]:
+                      - generic [ref=e1569]: 
+                      - text: Jayanagar 9 Block and
+                      - link "+9 centers" [ref=e1570]:
+                        - /url: /bangalore/hospitals-all/manipal-hospitals?specialization=hospital
+                  - paragraph [ref=e1571]:
+                    - text: ₹500 - ₹1300
+                    - generic [ref=e1572]: Consultation Fees
+                  - generic [ref=e1573]:
+                    - generic [ref=e1574]: 25 Specialities • 53 Doctors
+                    - generic [ref=e1575]:
+                      - generic [ref=e1576]: 
+                      - text: Open Today7:00 AM - 10:00 PM
+                - generic [ref=e1579]:
+                  - generic [ref=e1581]:
+                    - generic [ref=e1582]:
+                      - img "Doctor Image" [ref=e1586]
+                      - generic [ref=e1587]:
+                        - heading "Dr. R Manjunath" [level=3] [ref=e1588]:
+                          - link "Dr. R Manjunath" [ref=e1589]:
+                            - /url: /bangalore/doctor/dr-r-manjunath-internal-medicine?practice_id=1041383
+                        - paragraph [ref=e1590]: Internal Medicine
+                        - paragraph [ref=e1591]: 37 years experience
+                    - generic [ref=e1592]:
+                      - generic [ref=e1594]: 
+                      - generic [ref=e1595]:
+                        - text: 81%
+                        - generic [ref=e1596]: • 163 Patient Stories
+                  - generic [ref=e1598]:
+                    - generic [ref=e1599]:
+                      - img "Doctor Image" [ref=e1603]
+                      - generic [ref=e1604]:
+                        - heading "Dr. Aravind G. M." [level=3] [ref=e1605]:
+                          - link "Dr. Aravind G. M." [ref=e1606]:
+                            - /url: /bangalore/doctor/dr-aravind-g-m-internal-medicine?practice_id=1041383
+                        - paragraph [ref=e1607]: General Physician
+                        - paragraph [ref=e1608]: 27 years experience
+                    - generic [ref=e1609]:
+                      - generic [ref=e1611]: 
+                      - generic [ref=e1612]:
+                        - text: 91%
+                        - generic [ref=e1613]: • 198 Patient Stories
+                  - generic [ref=e1615]:
+                    - generic [ref=e1616]:
+                      - img "Doctor Image" [ref=e1620]
+                      - generic [ref=e1621]:
+                        - heading "Dr. Sharat D Hegde" [level=3] [ref=e1622]:
+                          - link "Dr. Sharat D Hegde" [ref=e1623]:
+                            - /url: /bangalore/doctor/dr-sharath-hegde-general-surgeon?practice_id=1041383
+                        - paragraph [ref=e1624]: General Physician
+                        - paragraph [ref=e1625]: 24 years experience
+                    - generic [ref=e1626]:
+                      - generic [ref=e1628]: 
+                      - generic [ref=e1629]:
+                        - text: 85%
+                        - generic [ref=e1630]: • 39 Patient Stories
+                  - generic [ref=e1632]:
+                    - generic [ref=e1633]:
+                      - img "Doctor Image" [ref=e1637]
+                      - generic [ref=e1638]:
+                        - heading "Dr. Gunashree B" [level=3] [ref=e1639]:
+                          - link "Dr. Gunashree B" [ref=e1640]:
+                            - /url: /bangalore/doctor/gunashree-b-general-physician?practice_id=1041383
+                        - paragraph [ref=e1641]: General Physician
+                        - paragraph [ref=e1642]: 8 years experience
+                    - generic [ref=e1643]:
+                      - generic [ref=e1645]: 
+                      - generic [ref=e1646]: 100%
+                  - generic [ref=e1648]:
+                    - generic [ref=e1649]:
+                      - img "Doctor Image" [ref=e1653]
+                      - generic [ref=e1654]:
+                        - heading "Dr. Chaya Patil" [level=3] [ref=e1655]:
+                          - link "Dr. Chaya Patil" [ref=e1656]:
+                            - /url: /bangalore/doctor/dr-chaya-patil-gynecologist-obstetrician?practice_id=1041383
+                        - paragraph [ref=e1657]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1658]: 36 years experience
+                    - generic [ref=e1659]:
+                      - generic [ref=e1661]: 
+                      - generic [ref=e1662]:
+                        - text: 97%
+                        - generic [ref=e1663]: • 208 Patient Stories
+                  - generic [ref=e1665]:
+                    - generic [ref=e1669]:
+                      - heading "Dr. Shashikala Hande" [level=3] [ref=e1670]:
+                        - link "Dr. Shashikala Hande" [ref=e1671]:
+                          - /url: /bangalore/doctor/drsashikala-gynecologist-obstetrician-gynecologist-obstetrician?practice_id=1041383
+                      - paragraph [ref=e1672]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1673]: 33 years experience
+                    - generic [ref=e1674]:
+                      - generic [ref=e1676]: 
+                      - generic [ref=e1677]:
+                        - text: 95%
+                        - generic [ref=e1678]: • 621 Patient Stories
+                  - generic [ref=e1680]:
+                    - generic [ref=e1684]:
+                      - heading "Dr. Nagasubramanyam S" [level=3] [ref=e1685]:
+                        - link "Dr. Nagasubramanyam S" [ref=e1686]:
+                          - /url: /bangalore/doctor/dr-nagasubramanyam-s-urologist-3?practice_id=1041383
+                      - paragraph [ref=e1687]: Urologist
+                      - paragraph [ref=e1688]: 42 years experience
+                    - generic [ref=e1689]:
+                      - generic [ref=e1691]: 
+                      - generic [ref=e1692]:
+                        - text: 95%
+                        - generic [ref=e1693]: • 256 Patient Stories
+                  - generic [ref=e1695]:
+                    - generic [ref=e1699]:
+                      - heading "Dr. Shantala M.N" [level=3] [ref=e1700]:
+                        - link "Dr. Shantala M.N" [ref=e1701]:
+                          - /url: /bangalore/doctor/dr-shantala-m-n-ear-nose-throat-ent-specialist?practice_id=1041383
+                      - paragraph [ref=e1702]: Ear-Nose-Throat (ENT) Specialist
+                      - paragraph [ref=e1703]: 27 years experience
+                    - generic [ref=e1704]:
+                      - generic [ref=e1706]: 
+                      - generic [ref=e1707]:
+                        - text: 98%
+                        - generic [ref=e1708]: • 585 Patient Stories
+                  - generic [ref=e1710]:
+                    - generic [ref=e1714]:
+                      - heading "Dr. Amarkishen Shetty" [level=3] [ref=e1715]:
+                        - link "Dr. Amarkishen Shetty" [ref=e1716]:
+                          - /url: /bangalore/doctor/dr-amarkishen-shetty-gastroenterologist?practice_id=1041383
+                      - paragraph [ref=e1717]: Gastroenterologist
+                      - paragraph [ref=e1718]: 37 years experience
+                    - generic [ref=e1719]:
+                      - generic [ref=e1721]: 
+                      - generic [ref=e1722]:
+                        - text: 87%
+                        - generic [ref=e1723]: • 149 Patient Stories
+                  - generic [ref=e1725]:
+                    - generic [ref=e1729]:
+                      - heading "Dr. M B Trishala" [level=3] [ref=e1730]:
+                        - link "Dr. M B Trishala" [ref=e1731]:
+                          - /url: /bangalore/doctor/dr-padmanayana-ophthalmologist?practice_id=1041383
+                      - paragraph [ref=e1732]: Ophthalmologist
+                      - paragraph [ref=e1733]: 36 years experience
+                    - generic [ref=e1734]:
+                      - generic [ref=e1736]: 
+                      - generic [ref=e1737]:
+                        - text: 100%
+                        - generic [ref=e1738]: • 26 Patient Stories
+                  - paragraph [ref=e1740]: See all 53 doctors
+              - generic [ref=e1741]:
+                - generic [ref=e1742]:
+                  - img "Star Icon" [ref=e1743]
+                  - generic [ref=e1744]:
+                    - text: "4.5"
+                    - generic [ref=e1745]: (2929 rated)
+                - generic [ref=e1746]:
+                  - button "Book Hospital Visit" [ref=e1747]
+                  - button " Call Hospital" [ref=e1749]:
+                    - generic [ref=e1750]: 
+                    - text: Call Hospital
+          - listitem [ref=e1751]:
+            - generic [ref=e1752] [cursor=pointer]:
+              - generic [ref=e1755]:
+                - generic [ref=e1756]:
+                  - link "Cloudnine Hospital - Old Airport Road" [ref=e1757]:
+                    - /url: /bangalore/hospital/cloudnine-hospital-old-airport-road?referrer=hospital_listing
+                    - heading "Cloudnine Hospital - Old Airport Road" [level=2] [ref=e1758]
+                  - paragraph [ref=e1759]:
+                    - generic [ref=e1760]: Multi-speciality Hospital
+                    - generic [ref=e1761]:
+                      - generic [ref=e1762]: 
+                      - text: Old Airport Road and
+                      - link "+14 centers" [ref=e1763]:
+                        - /url: /bangalore/hospitals-all/cloud-nine?specialization=hospital
+                  - paragraph [ref=e1764]:
+                    - text: ₹800 - ₹1450
+                    - generic [ref=e1765]: Consultation Fees
+                  - generic [ref=e1766]:
+                    - generic [ref=e1767]: 15 Specialities • 33 Doctors
+                    - generic [ref=e1768]:
+                      - generic [ref=e1769]: 
+                      - text: Open 24x7
+                - generic [ref=e1772]:
+                  - generic [ref=e1774]:
+                    - generic [ref=e1775]:
+                      - img "Doctor Image" [ref=e1779]
+                      - generic [ref=e1780]:
+                        - heading "Dr. Shobha Venkat" [level=3] [ref=e1781]:
+                          - link "Dr. Shobha Venkat" [ref=e1782]:
+                            - /url: /bangalore/doctor/dr-shobha-venkat-gynecologist-obstetrician?practice_id=939499
+                        - paragraph [ref=e1783]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1784]: 35 years experience
+                    - generic [ref=e1785]:
+                      - generic [ref=e1787]: 
+                      - generic [ref=e1788]:
+                        - text: 94%
+                        - generic [ref=e1789]: • 1881 Patient Stories
+                  - generic [ref=e1791]:
+                    - generic [ref=e1792]:
+                      - img "Doctor Image" [ref=e1796]
+                      - generic [ref=e1797]:
+                        - heading "Dr. D Malathi Raja" [level=3] [ref=e1798]:
+                          - link "Dr. D Malathi Raja" [ref=e1799]:
+                            - /url: /bangalore/doctor/dr-d-malathi-raja-pediatrician-1?practice_id=939499
+                        - paragraph [ref=e1800]: Pediatrician
+                        - paragraph [ref=e1801]: 24 years experience
+                    - generic [ref=e1802]:
+                      - generic [ref=e1804]: 
+                      - generic [ref=e1805]:
+                        - text: 95%
+                        - generic [ref=e1806]: • 66 Patient Stories
+                  - generic [ref=e1808]:
+                    - generic [ref=e1809]:
+                      - img "Doctor Image" [ref=e1813]
+                      - generic [ref=e1814]:
+                        - heading "Dr. Sandhya Rani" [level=3] [ref=e1815]:
+                          - link "Dr. Sandhya Rani" [ref=e1816]:
+                            - /url: /bangalore/doctor/dr-sandhya-rani-3-gynecologist-obstetrician-1?practice_id=939499
+                        - paragraph [ref=e1817]: Gynecologist/Obstetrician
+                        - paragraph [ref=e1818]: 20 years experience
+                    - generic [ref=e1819]:
+                      - generic [ref=e1821]: 
+                      - generic [ref=e1822]:
+                        - text: 98%
+                        - generic [ref=e1823]: • 47 Patient Stories
+                  - generic [ref=e1825]:
+                    - generic [ref=e1826]:
+                      - img "Doctor Image" [ref=e1830]
+                      - generic [ref=e1831]:
+                        - heading "Dr. Meghna Manocha" [level=3] [ref=e1832]:
+                          - link "Dr. Meghna Manocha" [ref=e1833]:
+                            - /url: /bangalore/doctor/dr-meghna-manocha-pediatrician-2-general-physician?practice_id=939499
+                        - paragraph [ref=e1834]: Pediatrician
+                        - paragraph [ref=e1835]: 24 years experience
+                    - generic [ref=e1836]:
+                      - generic [ref=e1838]: 
+                      - generic [ref=e1839]:
+                        - text: 97%
+                        - generic [ref=e1840]: • 555 Patient Stories
+                  - generic [ref=e1842]:
+                    - generic [ref=e1843]:
+                      - img "Doctor Image" [ref=e1847]
+                      - generic [ref=e1848]:
+                        - heading "Dr. Suvarna Biradar" [level=3] [ref=e1849]:
+                          - link "Dr. Suvarna Biradar" [ref=e1850]:
+                            - /url: /bangalore/doctor/dr-suvarna-jaka?practice_id=939499
+                        - paragraph [ref=e1851]: Pediatrician
+                        - paragraph [ref=e1852]: 21 years experience
+                    - generic [ref=e1853]:
+                      - generic [ref=e1855]: 
+                      - generic [ref=e1856]:
+                        - text: 100%
+                        - generic [ref=e1857]: • 52 Patient Stories
+                  - generic [ref=e1859]:
+                    - generic [ref=e1863]:
+                      - heading "Dr. Kumari Vinita" [level=3] [ref=e1864]:
+                        - link "Dr. Kumari Vinita" [ref=e1865]:
+                          - /url: /bangalore/doctor/dr-kumari-vinita-pediatrician-1?practice_id=939499
+                      - paragraph [ref=e1866]: Pediatrician
+                      - paragraph [ref=e1867]: 25 years experience
+                    - generic [ref=e1868]:
+                      - generic [ref=e1870]: 
+                      - generic [ref=e1871]:
+                        - text: 85%
+                        - generic [ref=e1872]: • 13 Patient Stories
+                  - generic [ref=e1874]:
+                    - generic [ref=e1878]:
+                      - heading "Dr. Meha Neelakantappa" [level=3] [ref=e1879]:
+                        - link "Dr. Meha Neelakantappa" [ref=e1880]:
+                          - /url: /bangalore/doctor/meha-neelakantappa-gynecologist-obstetrician?practice_id=939499
+                      - paragraph [ref=e1881]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1882]: 12 years experience
+                    - generic [ref=e1883]:
+                      - generic [ref=e1885]: 
+                      - generic [ref=e1886]:
+                        - text: 100%
+                        - generic [ref=e1887]: • 6 Patient Stories
+                  - generic [ref=e1889]:
+                    - generic [ref=e1893]:
+                      - heading "Dr. Radhika kamuni" [level=3] [ref=e1894]:
+                        - link "Dr. Radhika kamuni" [ref=e1895]:
+                          - /url: /bangalore/doctor/radhika-kamuni-gynecologist-obstetrician?practice_id=939499
+                      - paragraph [ref=e1896]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1897]: 19 years experience
+                    - generic [ref=e1898]:
+                      - generic [ref=e1900]: 
+                      - generic [ref=e1901]:
+                        - text: 97%
+                        - generic [ref=e1902]: • 190 Patient Stories
+                  - generic [ref=e1904]:
+                    - generic [ref=e1908]:
+                      - heading "Dr. Veerbhadra V Mallad" [level=3] [ref=e1909]:
+                        - link "Dr. Veerbhadra V Mallad" [ref=e1910]:
+                          - /url: /bangalore/doctor/dr-veerbhadra-v-mallad-paediatrics?practice_id=939499
+                      - paragraph [ref=e1911]: Pediatrician
+                      - paragraph [ref=e1912]: 21 years experience
+                    - generic [ref=e1913]:
+                      - generic [ref=e1915]: 
+                      - generic [ref=e1916]:
+                        - text: 76%
+                        - generic [ref=e1917]: • 17 Patient Stories
+                  - generic [ref=e1919]:
+                    - generic [ref=e1923]:
+                      - heading "Dr. S V Turli" [level=3] [ref=e1924]:
+                        - link "Dr. S V Turli" [ref=e1925]:
+                          - /url: /bangalore/doctor/dr-turli-lucas-general-physician?practice_id=939499
+                      - paragraph [ref=e1926]: Gynecologist/Obstetrician
+                      - paragraph [ref=e1927]: 11 years experience
+                    - generic [ref=e1928]:
+                      - generic [ref=e1930]: 
+                      - generic [ref=e1931]: 100%
+                  - paragraph [ref=e1933]: See all 33 doctors
+              - generic [ref=e1934]:
+                - generic [ref=e1935]:
+                  - img "Star Icon" [ref=e1936]
+                  - generic [ref=e1937]:
+                    - text: "4.5"
+                    - generic [ref=e1938]: (8377 rated)
+                - generic [ref=e1939]:
+                  - button "Book Hospital Visit" [ref=e1940]
+                  - button " Call Hospital" [ref=e1942]:
+                    - generic [ref=e1943]: 
+                    - text: Call Hospital
+        - generic [ref=e1947]:
+          - link "Home" [ref=e1950] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e1951]:
+            - generic [ref=e1952]: 
+            - generic [ref=e1954]: Bangalore
+        - table [ref=e1955]:
+          - rowgroup [ref=e1956]:
+            - row "hospital Name Rating Reviews Doctors Fee Range Location Year Est." [ref=e1957]:
+              - columnheader "hospital Name" [ref=e1958]
+              - columnheader "Rating" [ref=e1959]
+              - columnheader "Reviews" [ref=e1960]
+              - columnheader "Doctors" [ref=e1961]
+              - columnheader "Fee Range" [ref=e1962]
+              - columnheader "Location" [ref=e1963]
+              - columnheader "Year Est." [ref=e1964]
+          - rowgroup [ref=e1965]:
+            - row "Manipal Hospital Varthur Road (formerly Columbia Asia Hospital) 4.0 2296 83 - Whitefield 2014" [ref=e1966]:
+              - cell "Manipal Hospital Varthur Road (formerly Columbia Asia Hospital)" [ref=e1967]
+              - cell "4.0" [ref=e1968]
+              - cell "2296" [ref=e1969]
+              - cell "83" [ref=e1970]
+              - cell "-" [ref=e1971]
+              - cell "Whitefield" [ref=e1972]
+              - cell "2014" [ref=e1973]
+            - row "Manipal Hospitals 4.5 780 50 850 - 2000 Yeshwanthpur -" [ref=e1974]:
+              - cell "Manipal Hospitals" [ref=e1975]
+              - cell "4.5" [ref=e1976]
+              - cell "780" [ref=e1977]
+              - cell "50" [ref=e1978]
+              - cell "850 - 2000" [ref=e1979]
+              - cell "Yeshwanthpur" [ref=e1980]
+              - cell "-" [ref=e1981]
+            - row "Koshys Hospital 4.0 1994 19 750 - 1250 Ramamurthy Nagar 2008" [ref=e1982]:
+              - cell "Koshys Hospital" [ref=e1983]
+              - cell "4.0" [ref=e1984]
+              - cell "1994" [ref=e1985]
+              - cell "19" [ref=e1986]
+              - cell "750 - 1250" [ref=e1987]
+              - cell "Ramamurthy Nagar" [ref=e1988]
+              - cell "2008" [ref=e1989]
+            - row "Motherhood Hospital 4.5 1761 26 500 - 1000 Indiranagar 2011" [ref=e1990]:
+              - cell "Motherhood Hospital" [ref=e1991]
+              - cell "4.5" [ref=e1992]
+              - cell "1761" [ref=e1993]
+              - cell "26" [ref=e1994]
+              - cell "500 - 1000" [ref=e1995]
+              - cell "Indiranagar" [ref=e1996]
+              - cell "2011" [ref=e1997]
+            - row "Motherhood Hospital 4.5 1007 9 800 - 1000 Whitefield -" [ref=e1998]:
+              - cell "Motherhood Hospital" [ref=e1999]
+              - cell "4.5" [ref=e2000]
+              - cell "1007" [ref=e2001]
+              - cell "9" [ref=e2002]
+              - cell "800 - 1000" [ref=e2003]
+              - cell "Whitefield" [ref=e2004]
+              - cell "-" [ref=e2005]
+            - row "Sagar Hospitals 4.0 482 23 700 - 1500 Banashankari 2002" [ref=e2006]:
+              - cell "Sagar Hospitals" [ref=e2007]
+              - cell "4.0" [ref=e2008]
+              - cell "482" [ref=e2009]
+              - cell "23" [ref=e2010]
+              - cell "700 - 1500" [ref=e2011]
+              - cell "Banashankari" [ref=e2012]
+              - cell "2002" [ref=e2013]
+            - row "Apollo Cradle & Children’s Hospital 4.5 1494 13 500 - 1050 Whitefield -" [ref=e2014]:
+              - cell "Apollo Cradle & Children’s Hospital" [ref=e2015]
+              - cell "4.5" [ref=e2016]
+              - cell "1494" [ref=e2017]
+              - cell "13" [ref=e2018]
+              - cell "500 - 1050" [ref=e2019]
+              - cell "Whitefield" [ref=e2020]
+              - cell "-" [ref=e2021]
+            - row "Manipal Hospital 3.5 694 94 - Hebbal -" [ref=e2022]:
+              - cell "Manipal Hospital" [ref=e2023]
+              - cell "3.5" [ref=e2024]
+              - cell "694" [ref=e2025]
+              - cell "94" [ref=e2026]
+              - cell "-" [ref=e2027]
+              - cell "Hebbal" [ref=e2028]
+              - cell "-" [ref=e2029]
+            - row "Manipal Hospital 4.5 2929 53 500 - 1300 Jayanagar 9 Block -" [ref=e2030]:
+              - cell "Manipal Hospital" [ref=e2031]
+              - cell "4.5" [ref=e2032]
+              - cell "2929" [ref=e2033]
+              - cell "53" [ref=e2034]
+              - cell "500 - 1300" [ref=e2035]
+              - cell "Jayanagar 9 Block" [ref=e2036]
+              - cell "-" [ref=e2037]
+            - row "Cloudnine Hospital - Old Airport Road 4.5 8377 33 800 - 1450 Old Airport Road 2007" [ref=e2038]:
+              - cell "Cloudnine Hospital - Old Airport Road" [ref=e2039]
+              - cell "4.5" [ref=e2040]
+              - cell "8377" [ref=e2041]
+              - cell "33" [ref=e2042]
+              - cell "800 - 1450" [ref=e2043]
+              - cell "Old Airport Road" [ref=e2044]
+              - cell "2007" [ref=e2045]
+        - generic [ref=e2046]:
+          - generic [ref=e2047]:
+            - heading "Hospitals in Bangalore" [level=3] [ref=e2048]
+            - generic [ref=e2049]:
+              - text: •
+              - generic [ref=e2050]: Average Ratings
+              - generic "4.3" [ref=e2051]:
+                - generic [ref=e2052]:
+                  - generic [ref=e2053]:
+                    - generic [ref=e2054]: 
+                    - generic [ref=e2055]: 
+                    - generic [ref=e2056]: 
+                    - generic [ref=e2057]: 
+                    - generic [ref=e2058]: 
+                  - generic [ref=e2059]: "4.3"
+              - generic [ref=e2060]: (21814 Reviews & Ratings)
+          - generic [ref=e2061]:
+            - heading "Hospitals in Top Localities in Bangalore" [level=3] [ref=e2062]
+            - generic [ref=e2063]:
+              - generic [ref=e2064]:
+                - text: •
+                - link "Hospitals in Jayanagar 4 Block" [ref=e2066] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/jayanagar-4-block
+                  - generic [ref=e2067]: Hospitals in Jayanagar 4 Block
+              - generic [ref=e2068]:
+                - text: •
+                - link "Hospitals in Bellandur" [ref=e2070] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/bellandur
+                  - generic [ref=e2071]: Hospitals in Bellandur
+              - generic [ref=e2072]:
+                - text: •
+                - link "Hospitals in Yelahanka" [ref=e2074] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/yelahanka
+                  - generic [ref=e2075]: Hospitals in Yelahanka
+              - generic [ref=e2076]:
+                - text: •
+                - link "Hospitals in Indiranagar" [ref=e2078] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/indiranagar
+                  - generic [ref=e2079]: Hospitals in Indiranagar
+              - generic [ref=e2080]:
+                - text: •
+                - link "Hospitals in Whitefield" [ref=e2082] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/whitefield
+                  - generic [ref=e2083]: Hospitals in Whitefield
+              - generic [ref=e2084]:
+                - text: •
+                - link "Hospitals in Padmanabhanagar" [ref=e2086] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/padmanabhanagar
+                  - generic [ref=e2087]: Hospitals in Padmanabhanagar
+              - generic [ref=e2088]:
+                - text: •
+                - link "Hospitals in Nagarbhavi" [ref=e2090] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/nagarbhavi
+                  - generic [ref=e2091]: Hospitals in Nagarbhavi
+              - generic [ref=e2092]:
+                - text: •
+                - link "Hospitals in Kammana Halli" [ref=e2094] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/kammana-halli
+                  - generic [ref=e2095]: Hospitals in Kammana Halli
+              - generic [ref=e2096]:
+                - text: •
+                - link "Hospitals in Mathikere Bel" [ref=e2098] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/mathikere-bel
+                  - generic [ref=e2099]: Hospitals in Mathikere Bel
+              - generic [ref=e2100]:
+                - text: •
+                - link "Hospitals in Jp Nagar" [ref=e2102] [cursor=pointer]:
+                  - /url: /bangalore/hospitals/all-hospitals/jp-nagar
+                  - generic [ref=e2103]: Hospitals in Jp Nagar
+      - generic [ref=e2104]:
+        - generic [ref=e2105]:
+          - paragraph [ref=e2106]: Hospital Overview in Bangalore
+          - table [ref=e2108]:
+            - rowgroup [ref=e2109]:
+              - row "Min Avg Max" [ref=e2110]:
+                - columnheader [ref=e2111]
+                - columnheader "Min" [ref=e2112]
+                - columnheader "Avg" [ref=e2113]
+                - columnheader "Max" [ref=e2114]
+            - rowgroup [ref=e2115]:
+              - row "Fee ₹ - ₹ 1170 ₹ 5500" [ref=e2116]:
+                - cell "Fee" [ref=e2117]
+                - cell "₹ -" [ref=e2118]
+                - cell "₹ 1170" [ref=e2119]
+                - cell "₹ 5500" [ref=e2120]
+              - row "Wait Time 30 min 60 min 90 min" [ref=e2121]:
+                - cell "Wait Time" [ref=e2122]
+                - cell "30 min" [ref=e2123]
+                - cell "60 min" [ref=e2124]
+                - cell "90 min" [ref=e2125]
+              - row "Ratings  3.5  4.3  4.5" [ref=e2126]:
+                - cell "Ratings" [ref=e2127]
+                - cell " 3.5" [ref=e2128]:
+                  - generic [ref=e2129]: 
+                  - text: "3.5"
+                - cell " 4.3" [ref=e2130]:
+                  - generic [ref=e2131]: 
+                  - text: "4.3"
+                - cell " 4.5" [ref=e2132]:
+                  - generic [ref=e2133]: 
+                  - text: "4.5"
+              - row "Reviews 482 2181 8377" [ref=e2134]:
+                - cell "Reviews" [ref=e2135]
+                - cell "482" [ref=e2136]
+                - cell "2181" [ref=e2137]
+                - cell "8377" [ref=e2138]
+        - generic [ref=e2140]:
+          - generic [ref=e2141]:
+            - heading "Hospitals in Top Cities" [level=2] [ref=e2142]
+            - link "Hospitals in Pune" [ref=e2143] [cursor=pointer]:
+              - /url: /pune/hospitals/all-hospitals
+              - heading "Hospitals in Pune" [level=3] [ref=e2144]
+            - link "Hospitals in Thane" [ref=e2145] [cursor=pointer]:
+              - /url: /thane/hospitals/all-hospitals
+              - heading "Hospitals in Thane" [level=3] [ref=e2146]
+            - link "Hospitals in Indore" [ref=e2147] [cursor=pointer]:
+              - /url: /indore/hospitals/all-hospitals
+              - heading "Hospitals in Indore" [level=3] [ref=e2148]
+            - link "Hospitals in Noida" [ref=e2149] [cursor=pointer]:
+              - /url: /noida/hospitals/all-hospitals
+              - heading "Hospitals in Noida" [level=3] [ref=e2150]
+            - link "Hospitals in Chennai" [ref=e2151] [cursor=pointer]:
+              - /url: /chennai/hospitals/all-hospitals
+              - heading "Hospitals in Chennai" [level=3] [ref=e2152]
+            - link "Hospitals in Bhubaneswar" [ref=e2153] [cursor=pointer]:
+              - /url: /bhubaneswar/hospitals/all-hospitals
+              - heading "Hospitals in Bhubaneswar" [level=3] [ref=e2154]
+            - link "Hospitals in Bhopal" [ref=e2155] [cursor=pointer]:
+              - /url: /bhopal/hospitals/all-hospitals
+              - heading "Hospitals in Bhopal" [level=3] [ref=e2156]
+            - link "Hospitals in Lucknow" [ref=e2157] [cursor=pointer]:
+              - /url: /lucknow/hospitals/all-hospitals
+              - heading "Hospitals in Lucknow" [level=3] [ref=e2158]
+            - link "Hospitals in Mumbai" [ref=e2159] [cursor=pointer]:
+              - /url: /mumbai/hospitals/all-hospitals
+              - heading "Hospitals in Mumbai" [level=3] [ref=e2160]
+            - link "Hospitals in Delhi" [ref=e2161] [cursor=pointer]:
+              - /url: /delhi/hospitals/all-hospitals
+              - heading "Hospitals in Delhi" [level=3] [ref=e2162]
+          - generic [ref=e2163]:
+            - heading "Top speciality hospitals in Bangalore" [level=2] [ref=e2164]
+            - link "Orthopedic Hospitals in Bangalore" [ref=e2165] [cursor=pointer]:
+              - /url: /bangalore/hospitals/orthopedic-hospitals
+              - heading "Orthopedic Hospitals in Bangalore" [level=3] [ref=e2166]
+            - link "Andrology Hospitals in Bangalore" [ref=e2167] [cursor=pointer]:
+              - /url: /bangalore/hospitals/andrology-hospitals
+              - heading "Andrology Hospitals in Bangalore" [level=3] [ref=e2168]
+            - link "Pain Management Hospitals in Bangalore" [ref=e2169] [cursor=pointer]:
+              - /url: /bangalore/hospitals/pain-management-hospitals
+              - heading "Pain Management Hospitals in Bangalore" [level=3] [ref=e2170]
+            - link "Dental Hospitals in Bangalore" [ref=e2171] [cursor=pointer]:
+              - /url: /bangalore/hospitals/dental-hospitals
+              - heading "Dental Hospitals in Bangalore" [level=3] [ref=e2172]
+            - link "Neurology Hospitals in Bangalore" [ref=e2173] [cursor=pointer]:
+              - /url: /bangalore/hospitals/neurology-hospitals
+              - heading "Neurology Hospitals in Bangalore" [level=3] [ref=e2174]
+            - link "Speech Therapy Hospitals in Bangalore" [ref=e2175] [cursor=pointer]:
+              - /url: /bangalore/hospitals/speech-therapy-hospitals
+              - heading "Speech Therapy Hospitals in Bangalore" [level=3] [ref=e2176]
+            - link "Pediatric Cardiology Hospitals in Bangalore" [ref=e2177] [cursor=pointer]:
+              - /url: /bangalore/hospitals/pediatric-cardiology-hospitals
+              - heading "Pediatric Cardiology Hospitals in Bangalore" [level=3] [ref=e2178]
+            - link "Hair Transplant Surgery Hospitals in Bangalore" [ref=e2179] [cursor=pointer]:
+              - /url: /bangalore/hospitals/hair-transplant-surgery-hospitals
+              - heading "Hair Transplant Surgery Hospitals in Bangalore" [level=3] [ref=e2180]
+            - link "Gastroenterology Hospitals in Bangalore" [ref=e2181] [cursor=pointer]:
+              - /url: /bangalore/hospitals/gastroenterology-hospitals
+              - heading "Gastroenterology Hospitals in Bangalore" [level=3] [ref=e2182]
+            - link "Cardiology Hospitals in Bangalore" [ref=e2183] [cursor=pointer]:
+              - /url: /bangalore/hospitals/cardiology-hospitals
+              - heading "Cardiology Hospitals in Bangalore" [level=3] [ref=e2184]
+  - contentinfo [ref=e2185]:
+    - generic [ref=e2186]:
+      - generic [ref=e2187]:
+        - generic [ref=e2188]:
+          - generic [ref=e2189]: Practo
+          - generic [ref=e2190]:
+            - link "About" [ref=e2192] [cursor=pointer]:
+              - /url: /company/about
+              - generic [ref=e2193]: About
+            - link "Blog" [ref=e2195] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e2196]: Blog
+            - link "Careers" [ref=e2198] [cursor=pointer]:
+              - /url: /company/careers
+              - generic [ref=e2199]: Careers
+            - link "Press" [ref=e2201] [cursor=pointer]:
+              - /url: /company/press
+              - generic [ref=e2202]: Press
+            - link "Contact Us" [ref=e2204] [cursor=pointer]:
+              - /url: /company/contact
+              - generic [ref=e2205]: Contact Us
+        - generic [ref=e2206]:
+          - generic [ref=e2207]: For patients
+          - generic [ref=e2208]:
+            - link "Search for doctors" [ref=e2210] [cursor=pointer]:
+              - /url: /bangalore/doctors
+              - generic [ref=e2211]: Search for doctors
+            - link "Search for clinics" [ref=e2213] [cursor=pointer]:
+              - /url: /bangalore/clinics
+              - generic [ref=e2214]: Search for clinics
+            - link "Search for hospitals" [ref=e2216] [cursor=pointer]:
+              - /url: /bangalore/hospitals
+              - generic [ref=e2217]: Search for hospitals
+            - link "Read about medicines" [ref=e2219] [cursor=pointer]:
+              - /url: /medicine-info
+              - generic [ref=e2220]: Read about medicines
+            - link "Practo drive" [ref=e2222] [cursor=pointer]:
+              - /url: /drive
+              - generic [ref=e2223]: Practo drive
+            - link "Health app" [ref=e2225] [cursor=pointer]:
+              - /url: /health-app
+              - generic [ref=e2226]: Health app
+            - link "Practo Plus" [ref=e2228] [cursor=pointer]:
+              - /url: /plus?utm_source=topaz&utm_medium=web
+              - generic [ref=e2229]: Practo Plus
+        - generic [ref=e2230]:
+          - generic [ref=e2231]:
+            - generic [ref=e2232]: For doctors
+            - link "Practo Profile" [ref=e2234] [cursor=pointer]:
+              - /url: /providers/doctors/profile
+              - generic [ref=e2235]: Practo Profile
+          - generic [ref=e2236]:
+            - generic [ref=e2237]: For clinics
+            - generic [ref=e2238]:
+              - link "Practo Prime" [ref=e2239] [cursor=pointer]:
+                - /url: /providers/prime
+                - generic [ref=e2240]: Practo Prime
+              - link "Ray by Practo" [ref=e2241] [cursor=pointer]:
+                - /url: /providers/clinics/ray
+                - generic [ref=e2242]: Ray by Practo
+              - link "Practo Reach" [ref=e2243] [cursor=pointer]:
+                - /url: /providers/clinics/reach
+                - generic [ref=e2244]: Practo Reach
+              - link "Ray Tab" [ref=e2245] [cursor=pointer]:
+                - /url: /providers/clinics/ray/features#rayTab
+                - generic [ref=e2246]: Ray Tab
+              - link "Practo Pro" [ref=e2247] [cursor=pointer]:
+                - /url: /practo-pro-app
+                - generic [ref=e2248]: Practo Pro
+        - generic [ref=e2249]:
+          - generic [ref=e2250]:
+            - generic [ref=e2251]: For hospitals
+            - generic [ref=e2252]:
+              - link "Insta by Practo" [ref=e2253] [cursor=pointer]:
+                - /url: /providers/hospitals/insta
+                - generic [ref=e2254]: Insta by Practo
+              - link "Qikwell by Practo" [ref=e2255] [cursor=pointer]:
+                - /url: /providers/hospitals/qikwell
+                - generic [ref=e2256]: Qikwell by Practo
+              - link "Practo Profile" [ref=e2257] [cursor=pointer]:
+                - /url: /providers/hospitals/profile
+                - generic [ref=e2258]: Practo Profile
+              - link "Practo Reach" [ref=e2259] [cursor=pointer]:
+                - /url: /providers/hospitals/reach
+                - generic [ref=e2260]: Practo Reach
+              - link "Practo Drive" [ref=e2261] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e2262]: Practo Drive
+          - generic [ref=e2263]:
+            - generic [ref=e2264]: For Corporates
+            - link "Wellness Plans" [ref=e2266] [cursor=pointer]:
+              - /url: /plus/corporate
+              - generic [ref=e2267]: Wellness Plans
+        - generic [ref=e2268]:
+          - generic [ref=e2269]: More
+          - generic [ref=e2270]:
+            - link "Help" [ref=e2272] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e2273]: Help
+            - link "Developers" [ref=e2275] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e2276]: Developers
+            - link "Privacy Policy" [ref=e2278] [cursor=pointer]:
+              - /url: /company/privacy
+              - generic [ref=e2279]: Privacy Policy
+            - link "Terms & Conditions" [ref=e2281] [cursor=pointer]:
+              - /url: /company/terms
+              - generic [ref=e2282]: Terms & Conditions
+            - link "PCS T&C" [ref=e2284] [cursor=pointer]:
+              - /url: https://www.practostatic.com/pcs-assets/PCS_T_Cs.pdf
+              - generic [ref=e2285]: PCS T&C
+            - link "Healthcare Directory" [ref=e2287] [cursor=pointer]:
+              - /url: /sitemap
+              - generic [ref=e2288]: Healthcare Directory
+            - link "Practo Health Wiki" [ref=e2290] [cursor=pointer]:
+              - /url: /health-wiki/
+              - generic [ref=e2291]: Practo Health Wiki
+        - generic [ref=e2292]:
+          - generic [ref=e2293]: Social
+          - generic [ref=e2294]:
+            - link "Facebook" [ref=e2296] [cursor=pointer]:
+              - /url: //www.facebook.com/practo
+              - generic [ref=e2297]: Facebook
+            - link "Twitter" [ref=e2299] [cursor=pointer]:
+              - /url: //twitter.com/Practo
+              - generic [ref=e2300]: Twitter
+            - link "LinkedIn" [ref=e2302] [cursor=pointer]:
+              - /url: //www.linkedin.com/company/practo-technologies-pvt-ltd
+              - generic [ref=e2303]: LinkedIn
+            - link "Youtube" [ref=e2305] [cursor=pointer]:
+              - /url: //www.youtube.com/user/PractoSupport
+              - generic [ref=e2306]: Youtube
+            - link "Github" [ref=e2308] [cursor=pointer]:
+              - /url: //github.com/practo
+              - generic [ref=e2309]: Github
+      - generic [ref=e2310]:
+        - img "practo logo" [ref=e2311]
+        - generic [ref=e2312]: Copyright © 2017, Practo. All rights reserved.
+```
